@@ -106,16 +106,16 @@
     <string name="settings_sign_in_google">Se connecter avec Google</string>
     <string name="settings_sign_out">Se déconnecter</string>
     <string name="settings_sync_now">Synchroniser maintenant</string>
-    <string name="settings_cloud_unavailable">La sync cloud s'active lorsque Google Play Services et Firebase sont configurés.</string>
+    <string name="settings_cloud_unavailable">La sync cloud s\'active lorsque Google Play Services et Firebase sont configurés.</string>
     <string name="settings_developer_preview">Aperçu hors-ligne / Test Pro</string>
     <string name="settings_developer_preview_desc">Basculez entre les modes Free et Pro pour les tests.</string>
     <string name="settings_privacy_policy">Politique de confidentialité</string>
-    <string name="cloud_web_client_missing">L'ID client Google Sign-In n'est pas configuré dans cette version.</string>
+    <string name="cloud_web_client_missing">L\'ID client Google Sign-In n\'est pas configuré dans cette version.</string>
 
     <string name="msg_copied_clipboard">Code %1$s copié dans le presse-papiers</string>
     <string name="msg_board_saved">\"%1$s\" enregistré dans les archives</string>
-    <string name="msg_import_too_large">L'image dépasse la limite de sécurité de 12 Mo</string>
+    <string name="msg_import_too_large">L\'image dépasse la limite de sécurité de 12 Mo</string>
     <string name="msg_ocr_complete">Extraction de %1$d nœuds et %2$d lignes de tableau</string>
-    <string name="msg_camera_permission_needed">L'autorisation de la caméra est requise pour capturer une photo</string>
+    <string name="msg_camera_permission_needed">L\'autorisation de la caméra est requise pour capturer une photo</string>
     <string name="msg_pro_required">Débloquez Board2Code Pro pour utiliser cette fonctionnalité</string>
 </resources>

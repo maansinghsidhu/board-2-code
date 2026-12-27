@@ -113,9 +113,9 @@
     <string name="cloud_web_client_missing">L\'ID client di Google Sign-In non è configurato in questa build.</string>
 
     <string name="msg_copied_clipboard">Codice %1$s copiato negli appunti</string>
-    <string name="msg_board_saved">\"%1$s\" salvato nell'archivio locale</string>
-    <string name="msg_import_too_large">L'immagine supera il limite di sicurezza di 12 MB</string>
+    <string name="msg_board_saved">\"%1$s\" salvato nell\'archivio locale</string>
+    <string name="msg_import_too_large">L\'immagine supera il limite di sicurezza di 12 MB</string>
     <string name="msg_ocr_complete">Estratti %1$d nodi e %2$d righe di tabella</string>
-    <string name="msg_camera_permission_needed">L'autorizzazione della fotocamera è necessaria per catturare una foto della lavagna</string>
+    <string name="msg_camera_permission_needed">L\'autorizzazione della fotocamera è necessaria per catturare una foto della lavagna</string>
     <string name="msg_pro_required">Sblocca Board2Code Pro per utilizzare questa funzione</string>
 </resources>
