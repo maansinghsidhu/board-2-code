@@ -2,6 +2,7 @@ package com.northfield.board2code.ui
 
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
@@ -40,6 +41,9 @@ class BoardWorkspaceRobolectricTest {
     @Test
     fun settingsProPreviewToggleUnlocksProBadge() {
         composeRule.onNodeWithTag("btn_open_settings").performClick()
+        composeRule.waitUntil(timeoutMillis = 5_000) {
+            composeRule.onAllNodesWithTag("switch_pro_preview").fetchSemanticsNodes().isNotEmpty()
+        }
         composeRule.onNodeWithTag("switch_pro_preview").performScrollTo().assertIsDisplayed()
         composeRule.onNodeWithTag("switch_pro_preview").performClick()
         composeRule.waitForIdle()
