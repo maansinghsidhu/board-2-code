@@ -260,7 +260,10 @@ object CodeEmitterAndValidator {
         if (lines.isEmpty()) {
             return SyntaxValidationResult(false, 0, 0, listOf(SyntaxLineError(1, "Empty Markdown document")))
         }
-        val tableLines = code.lines().mapIndexedNotNull { idx, s -> if (s.trim().startsWith("|")) (idx + 1) to s.trim() else null }
+        val tableLines =
+            code.lines().mapIndexedNotNull { idx, s ->
+                if (s.trim().startsWith("|")) (idx + 1) to s.trim() else null
+            }
         val errors = mutableListOf<SyntaxLineError>()
         if (tableLines.isNotEmpty()) {
             val expectedCols = tableLines.first().second.split("|").size - 2

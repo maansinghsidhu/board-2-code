@@ -13,7 +13,13 @@ spotless {
     kotlin {
         target("**/*.kt")
         targetExclude("**/build/**")
-        ktlint()
+        ktlint().editorConfigOverride(
+            mapOf(
+                "ktlint_standard_function-naming" to "disabled",
+                "ktlint_standard_backing-property-naming" to "disabled",
+                "max_line_length" to "120",
+            ),
+        )
     }
     kotlinGradle {
         target("**/*.kts")

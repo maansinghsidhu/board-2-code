@@ -410,13 +410,49 @@ class WhiteboardBitmapPipeline(
         val ink = markerPaint("#0F172A", 4f)
         val blueInk = markerPaint("#2563EB", 4f)
         val textPaint = labelPaint("#0F172A", 21f)
-        drawLabeledBox(canvas, width * 0.30f, height * 0.18f, width * 0.40f, height * 0.12f, "TENANT_USER", blueInk, textPaint)
+        drawLabeledBox(
+            canvas,
+            width * 0.30f,
+            height * 0.18f,
+            width * 0.40f,
+            height * 0.12f,
+            "TENANT_USER",
+            blueInk,
+            textPaint,
+        )
         canvas.drawLine(width * 0.50f, height * 0.30f, width * 0.50f, height * 0.42f, ink)
-        drawLabeledBox(canvas, width * 0.28f, height * 0.42f, width * 0.44f, height * 0.12f, "BOARD_CAPTURE", blueInk, textPaint)
+        drawLabeledBox(
+            canvas,
+            width * 0.28f,
+            height * 0.42f,
+            width * 0.44f,
+            height * 0.12f,
+            "BOARD_CAPTURE",
+            blueInk,
+            textPaint,
+        )
         canvas.drawLine(width * 0.38f, height * 0.54f, width * 0.28f, height * 0.68f, ink)
         canvas.drawLine(width * 0.62f, height * 0.54f, width * 0.72f, height * 0.68f, ink)
-        drawLabeledBox(canvas, width * 0.13f, height * 0.68f, width * 0.30f, height * 0.11f, "DIAGRAM_NODE", ink, textPaint)
-        drawLabeledBox(canvas, width * 0.57f, height * 0.68f, width * 0.30f, height * 0.11f, "EXPORT_BATCH", ink, textPaint)
+        drawLabeledBox(
+            canvas,
+            width * 0.13f,
+            height * 0.68f,
+            width * 0.30f,
+            height * 0.11f,
+            "DIAGRAM_NODE",
+            ink,
+            textPaint,
+        )
+        drawLabeledBox(
+            canvas,
+            width * 0.57f,
+            height * 0.68f,
+            width * 0.30f,
+            height * 0.11f,
+            "EXPORT_BATCH",
+            ink,
+            textPaint,
+        )
     }
 
     private fun drawLabeledBox(

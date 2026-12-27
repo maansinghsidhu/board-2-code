@@ -31,7 +31,6 @@ import com.northfield.board2code.ui.theme.Board2CodeTheme
 class MainActivity : ComponentActivity() {
     private val viewModel: BoardViewModel by viewModels()
 
-    @OptIn(ExperimentalComposeUiApi::class)
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
@@ -41,122 +40,128 @@ class MainActivity : ComponentActivity() {
         }
 
         setContent {
-            val state by viewModel.uiState.collectAsStateWithLifecycle()
-            val snackbarHostState = remember { SnackbarHostState() }
+            Board2CodeAppRoot()
+        }
+    }
 
-            LifecycleEventEffect(Lifecycle.Event.ON_RESUME) {
-                viewModel.onAppResume()
+    @OptIn(ExperimentalComposeUiApi::class)
+    @Composable
+    private fun Board2CodeAppRoot() {
+        val state by viewModel.uiState.collectAsStateWithLifecycle()
+        val snackbarHostState = remember { SnackbarHostState() }
+
+        LifecycleEventEffect(Lifecycle.Event.ON_RESUME) {
+            viewModel.onAppResume()
+        }
+
+        val cameraLauncher =
+            rememberLauncherForActivityResult(
+                contract = ActivityResultContracts.TakePicture(),
+            ) { captured ->
+                viewModel.onCameraPhotoCaptured(captured)
             }
 
-            val cameraLauncher =
-                rememberLauncherForActivityResult(
-                    contract = ActivityResultContracts.TakePicture(),
-                ) { captured ->
-                    viewModel.onCameraPhotoCaptured(captured)
+        val permissionLauncher =
+            rememberLauncherForActivityResult(
+                contract = ActivityResultContracts.RequestPermission(),
+            ) { granted ->
+                if (granted) {
+                    cameraLauncher.launch(viewModel.createCameraCaptureUri())
+                } else {
+                    snackbarHostState.currentSnackbarData?.dismiss()
                 }
+            }
 
-            val permissionLauncher =
-                rememberLauncherForActivityResult(
-                    contract = ActivityResultContracts.RequestPermission(),
-                ) { granted ->
+        val galleryLauncher =
+            rememberLauncherForActivityResult(
+                contract = ActivityResultContracts.GetContent(),
+            ) { uri ->
+                if (uri != null) {
+                    viewModel.importImageUri(uri)
+                }
+            }
+
+        LaunchedEffect(Unit) {
+            viewModel.events.collect { event ->
+                when (event) {
+                    is UiOneShotEvent.ShowMessage -> {
+                        snackbarHostState.showSnackbar(event.text)
+                    }
+                    is UiOneShotEvent.ShareArtifact -> {
+                        startActivity(Intent.createChooser(event.intent, getString(R.string.action_share)))
+                    }
+                }
+            }
+        }
+
+        Board2CodeTheme(
+            themePreference = state.preferences.themePreference,
+            dynamicColorEnabled = state.preferences.dynamicColorEnabled,
+        ) {
+            BoardWorkspaceScreen(
+                state = state,
+                snackbarHostState = snackbarHostState,
+                onOpenSheet = viewModel::openSheet,
+                onCloseSheet = viewModel::closeSheet,
+                onSelectMode = viewModel::selectMode,
+                onCornerDragged = viewModel::updateQuadCorner,
+                onResetQuad = viewModel::resetQuad,
+                onTogglePreview = viewModel::toggleDewarpedPreview,
+                onToggleGlare = viewModel::toggleGlareRemoval,
+                onRunLocalScan = viewModel::runLocalOcrScan,
+                onRunProAiScan = viewModel::runProAiTopologyParse,
+                onCycleSplit = viewModel::cycleSplitFraction,
+                onSelectFormat = viewModel::selectFormat,
+                onSelectInspectorTab = viewModel::selectInspectorTab,
+                onCodeChanged = viewModel::updateEditedCode,
+                onAddNode = viewModel::addFlowNode,
+                onUpdateNode = viewModel::updateFlowNode,
+                onRemoveNode = viewModel::removeFlowNode,
+                onUpdateEdgeLabel = viewModel::updateEdgeLabel,
+                onAddTableRow = viewModel::addTableRow,
+                onUpdateTableCell = viewModel::updateTableCell,
+                onRemoveTableRow = viewModel::removeTableRow,
+                onCopyCode = viewModel::copyActiveCodeToClipboard,
+                onShareCode = viewModel::shareActiveBoardArtifact,
+                onSaveBoard = viewModel::saveActiveBoard,
+                onExportZip = viewModel::exportBatchZip,
+                onExportPdf = viewModel::exportArchitecturePdf,
+                onTakePhoto = {
+                    val granted =
+                        ContextCompat.checkSelfPermission(
+                            this,
+                            Manifest.permission.CAMERA,
+                        ) == PackageManager.PERMISSION_GRANTED
                     if (granted) {
                         cameraLauncher.launch(viewModel.createCameraCaptureUri())
                     } else {
-                        snackbarHostState.currentSnackbarData?.dismiss()
+                        permissionLauncher.launch(Manifest.permission.CAMERA)
                     }
-                }
-
-            val galleryLauncher =
-                rememberLauncherForActivityResult(
-                    contract = ActivityResultContracts.GetContent(),
-                ) { uri ->
-                    if (uri != null) {
-                        viewModel.importImageUri(uri)
-                    }
-                }
-
-            LaunchedEffect(Unit) {
-                viewModel.events.collect { event ->
-                    when (event) {
-                        is UiOneShotEvent.ShowMessage -> {
-                            snackbarHostState.showSnackbar(event.text)
-                        }
-                        is UiOneShotEvent.ShareArtifact -> {
-                            startActivity(Intent.createChooser(event.intent, getString(R.string.action_share)))
-                        }
-                    }
-                }
-            }
-
-            Board2CodeTheme(
-                themePreference = state.preferences.themePreference,
-                dynamicColorEnabled = state.preferences.dynamicColorEnabled,
-            ) {
-                BoardWorkspaceScreen(
-                    state = state,
-                    snackbarHostState = snackbarHostState,
-                    onOpenSheet = viewModel::openSheet,
-                    onCloseSheet = viewModel::closeSheet,
-                    onSelectMode = viewModel::selectMode,
-                    onCornerDragged = viewModel::updateQuadCorner,
-                    onResetQuad = viewModel::resetQuad,
-                    onTogglePreview = viewModel::toggleDewarpedPreview,
-                    onToggleGlare = viewModel::toggleGlareRemoval,
-                    onRunLocalScan = viewModel::runLocalOcrScan,
-                    onRunProAiScan = viewModel::runProAiTopologyParse,
-                    onCycleSplit = viewModel::cycleSplitFraction,
-                    onSelectFormat = viewModel::selectFormat,
-                    onSelectInspectorTab = viewModel::selectInspectorTab,
-                    onCodeChanged = viewModel::updateEditedCode,
-                    onAddNode = viewModel::addFlowNode,
-                    onUpdateNode = viewModel::updateFlowNode,
-                    onRemoveNode = viewModel::removeFlowNode,
-                    onUpdateEdgeLabel = viewModel::updateEdgeLabel,
-                    onAddTableRow = viewModel::addTableRow,
-                    onUpdateTableCell = viewModel::updateTableCell,
-                    onRemoveTableRow = viewModel::removeTableRow,
-                    onCopyCode = viewModel::copyActiveCodeToClipboard,
-                    onShareCode = viewModel::shareActiveBoardArtifact,
-                    onSaveBoard = viewModel::saveActiveBoard,
-                    onExportZip = viewModel::exportBatchZip,
-                    onExportPdf = viewModel::exportArchitecturePdf,
-                    onTakePhoto = {
-                        val granted =
-                            ContextCompat.checkSelfPermission(
-                                this,
-                                Manifest.permission.CAMERA,
-                            ) == PackageManager.PERMISSION_GRANTED
-                        if (granted) {
-                            cameraLauncher.launch(viewModel.createCameraCaptureUri())
-                        } else {
-                            permissionLauncher.launch(Manifest.permission.CAMERA)
-                        }
-                    },
-                    onPickGallery = { galleryLauncher.launch("image/*") },
-                    onLoadSample = viewModel::loadSamplePreset,
-                    onHistoryQueryChange = viewModel::updateHistoryQuery,
-                    onSelectSavedBoard = viewModel::loadSavedBoard,
-                    onDeleteSavedBoard = viewModel::deleteSavedBoard,
-                    onSelectPlan = { product -> viewModel.purchaseProProduct(this, product) },
-                    onRestorePurchases = viewModel::restorePurchases,
-                    onSelectTheme = viewModel::setThemePreference,
-                    onToggleDynamicColor = viewModel::setDynamicColorEnabled,
-                    onSelectMermaidTheme = viewModel::setMermaidTheme,
-                    onToggleDebugPro = viewModel::setDebugProPreview,
-                    onSignInGoogle = { viewModel.signInWithGoogle(this) },
-                    onSignOutGoogle = viewModel::signOutCloud,
-                    onSyncNow = viewModel::syncCloudWorkspace,
-                    onOpenPrivacyPolicy = {
-                        val urlIntent =
-                            Intent(
-                                Intent.ACTION_VIEW,
-                                Uri.parse(PRIVACY_POLICY_URL),
-                            )
-                        runCatching { startActivity(urlIntent) }
-                    },
-                    modifier = Modifier.semantics { testTagsAsResourceId = true },
-                )
-            }
+                },
+                onPickGallery = { galleryLauncher.launch("image/*") },
+                onLoadSample = viewModel::loadSamplePreset,
+                onHistoryQueryChange = viewModel::updateHistoryQuery,
+                onSelectSavedBoard = viewModel::loadSavedBoard,
+                onDeleteSavedBoard = viewModel::deleteSavedBoard,
+                onSelectPlan = { product -> viewModel.purchaseProProduct(this, product) },
+                onRestorePurchases = viewModel::restorePurchases,
+                onSelectTheme = viewModel::setThemePreference,
+                onToggleDynamicColor = viewModel::setDynamicColorEnabled,
+                onSelectMermaidTheme = viewModel::setMermaidTheme,
+                onToggleDebugPro = viewModel::setDebugProPreview,
+                onSignInGoogle = { viewModel.signInWithGoogle(this) },
+                onSignOutGoogle = viewModel::signOutCloud,
+                onSyncNow = viewModel::syncCloudWorkspace,
+                onOpenPrivacyPolicy = {
+                    val urlIntent =
+                        Intent(
+                            Intent.ACTION_VIEW,
+                            Uri.parse(PRIVACY_POLICY_URL),
+                        )
+                    runCatching { startActivity(urlIntent) }
+                },
+                modifier = Modifier.semantics { testTagsAsResourceId = true },
+            )
         }
     }
 

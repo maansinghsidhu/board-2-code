@@ -159,108 +159,121 @@ object SampleBoardsCatalog {
         updatedAtMillis: Long = 1_735_300_000_000L,
     ): BoardDocument =
         when (preset) {
-            SampleBoardPreset.AUTH_GATEWAY ->
-                BoardDocument(
-                    id = id,
-                    title = "OAuth2 API Gateway",
-                    mode = BoardMode.FLOWCHART,
-                    quad = CornerQuad.DEFAULT_SKEWED,
-                    nodes =
-                        listOf(
-                            FlowNode("A", "Mobile Client", NodeShape.STADIUM, 0, 0),
-                            FlowNode("B", "Valid JWT?", NodeShape.DIAMOND, 1, 0),
-                            FlowNode("C", "Rate Limiter", NodeShape.RECTANGLE, 2, 0),
-                            FlowNode("D", "401 Reject", NodeShape.STADIUM, 2, 1),
-                            FlowNode("E", "Session DB", NodeShape.DATABASE, 3, 0),
-                        ),
-                    edges =
-                        listOf(
-                            FlowEdge("e1", "A", "B", "Bearer"),
-                            FlowEdge("e2", "B", "C", "Yes"),
-                            FlowEdge("e3", "B", "D", "No"),
-                            FlowEdge("e4", "C", "E", "Quota OK"),
-                        ),
-                    table =
-                        TableGrid(
-                            headers = listOf("Node", "Label", "Shape"),
-                            rows =
-                                listOf(
-                                    listOf("A", "Mobile Client", "Stadium"),
-                                    listOf("B", "Valid JWT?", "Diamond"),
-                                    listOf("C", "Rate Limiter", "Process"),
-                                    listOf("D", "401 Reject", "Stadium"),
-                                    listOf("E", "Session DB", "Database"),
-                                ),
-                        ),
-                    sourcePreset = SampleBoardPreset.AUTH_GATEWAY,
-                    updatedAtMillis = updatedAtMillis,
-                )
-
-            SampleBoardPreset.SPRINT_CAPACITY ->
-                BoardDocument(
-                    id = id,
-                    title = "Sprint 14 Capacity Grid",
-                    mode = BoardMode.TABLE,
-                    quad =
-                        CornerQuad(
-                            topLeft = NormalizedPoint(0.10f, 0.12f),
-                            topRight = NormalizedPoint(0.91f, 0.09f),
-                            bottomRight = NormalizedPoint(0.93f, 0.89f),
-                            bottomLeft = NormalizedPoint(0.07f, 0.91f),
-                        ),
-                    nodes =
-                        listOf(
-                            FlowNode("T1", "Core OCR", NodeShape.RECTANGLE, 0, 0),
-                            FlowNode("T2", "Cloud Sync", NodeShape.RECTANGLE, 1, 0),
-                        ),
-                    edges = listOf(FlowEdge("et1", "T1", "T2", "Depends")),
-                    table =
-                        TableGrid(
-                            headers = listOf("Squad", "Owner", "Points", "Status"),
-                            rows =
-                                listOf(
-                                    listOf("Vision OCR", "Maya", "13", "Done"),
-                                    listOf("Mermaid AST", "Liam", "8", "In Review"),
-                                    listOf("CSV Sanitizer", "Noah", "5", "Done"),
-                                    listOf("Cloud Sync", "Aria", "13", "Ready"),
-                                ),
-                        ),
-                    sourcePreset = SampleBoardPreset.SPRINT_CAPACITY,
-                    updatedAtMillis = updatedAtMillis,
-                )
-
-            SampleBoardPreset.MICROSERVICE_ERD ->
-                BoardDocument(
-                    id = id,
-                    title = "Sync Tenant Schema",
-                    mode = BoardMode.ERD,
-                    quad = CornerQuad.DEFAULT_SKEWED,
-                    nodes =
-                        listOf(
-                            FlowNode("U", "TENANT_USER", NodeShape.DATABASE, 0, 0),
-                            FlowNode("B", "BOARD_CAPTURE", NodeShape.RECTANGLE, 1, 0),
-                            FlowNode("N", "DIAGRAM_NODE", NodeShape.RECTANGLE, 2, 0),
-                            FlowNode("X", "EXPORT_BATCH", NodeShape.STADIUM, 2, 1),
-                        ),
-                    edges =
-                        listOf(
-                            FlowEdge("r1", "U", "B", "owns"),
-                            FlowEdge("r2", "B", "N", "contains"),
-                            FlowEdge("r3", "B", "X", "exports"),
-                        ),
-                    table =
-                        TableGrid(
-                            headers = listOf("Entity", "Primary Key", "Relation"),
-                            rows =
-                                listOf(
-                                    listOf("TENANT_USER", "uid", "1:N captures"),
-                                    listOf("BOARD_CAPTURE", "board_id", "1:N nodes"),
-                                    listOf("DIAGRAM_NODE", "node_id", "N:1 capture"),
-                                    listOf("EXPORT_BATCH", "batch_id", "N:1 capture"),
-                                ),
-                        ),
-                    sourcePreset = SampleBoardPreset.MICROSERVICE_ERD,
-                    updatedAtMillis = updatedAtMillis,
-                )
+            SampleBoardPreset.AUTH_GATEWAY -> authGatewayPreset(id, updatedAtMillis)
+            SampleBoardPreset.SPRINT_CAPACITY -> sprintCapacityPreset(id, updatedAtMillis)
+            SampleBoardPreset.MICROSERVICE_ERD -> microserviceErdPreset(id, updatedAtMillis)
         }
+
+    private fun authGatewayPreset(
+        id: String,
+        updatedAtMillis: Long,
+    ): BoardDocument =
+        BoardDocument(
+            id = id,
+            title = "OAuth2 API Gateway",
+            mode = BoardMode.FLOWCHART,
+            quad = CornerQuad.DEFAULT_SKEWED,
+            nodes =
+                listOf(
+                    FlowNode("A", "Mobile Client", NodeShape.STADIUM, 0, 0),
+                    FlowNode("B", "Valid JWT?", NodeShape.DIAMOND, 1, 0),
+                    FlowNode("C", "Rate Limiter", NodeShape.RECTANGLE, 2, 0),
+                    FlowNode("D", "401 Reject", NodeShape.STADIUM, 2, 1),
+                    FlowNode("E", "Session DB", NodeShape.DATABASE, 3, 0),
+                ),
+            edges =
+                listOf(
+                    FlowEdge("e1", "A", "B", "Bearer"),
+                    FlowEdge("e2", "B", "C", "Yes"),
+                    FlowEdge("e3", "B", "D", "No"),
+                    FlowEdge("e4", "C", "E", "Quota OK"),
+                ),
+            table =
+                TableGrid(
+                    headers = listOf("Node", "Label", "Shape"),
+                    rows =
+                        listOf(
+                            listOf("A", "Mobile Client", "Stadium"),
+                            listOf("B", "Valid JWT?", "Diamond"),
+                            listOf("C", "Rate Limiter", "Process"),
+                            listOf("D", "401 Reject", "Stadium"),
+                            listOf("E", "Session DB", "Database"),
+                        ),
+                ),
+            sourcePreset = SampleBoardPreset.AUTH_GATEWAY,
+            updatedAtMillis = updatedAtMillis,
+        )
+
+    private fun sprintCapacityPreset(
+        id: String,
+        updatedAtMillis: Long,
+    ): BoardDocument =
+        BoardDocument(
+            id = id,
+            title = "Sprint 14 Capacity Grid",
+            mode = BoardMode.TABLE,
+            quad =
+                CornerQuad(
+                    topLeft = NormalizedPoint(0.10f, 0.12f),
+                    topRight = NormalizedPoint(0.91f, 0.09f),
+                    bottomRight = NormalizedPoint(0.93f, 0.89f),
+                    bottomLeft = NormalizedPoint(0.07f, 0.91f),
+                ),
+            nodes =
+                listOf(
+                    FlowNode("T1", "Core OCR", NodeShape.RECTANGLE, 0, 0),
+                    FlowNode("T2", "Cloud Sync", NodeShape.RECTANGLE, 1, 0),
+                ),
+            edges = listOf(FlowEdge("et1", "T1", "T2", "Depends")),
+            table =
+                TableGrid(
+                    headers = listOf("Squad", "Owner", "Points", "Status"),
+                    rows =
+                        listOf(
+                            listOf("Vision OCR", "Maya", "13", "Done"),
+                            listOf("Mermaid AST", "Liam", "8", "In Review"),
+                            listOf("CSV Sanitizer", "Noah", "5", "Done"),
+                            listOf("Cloud Sync", "Aria", "13", "Ready"),
+                        ),
+                ),
+            sourcePreset = SampleBoardPreset.SPRINT_CAPACITY,
+            updatedAtMillis = updatedAtMillis,
+        )
+
+    private fun microserviceErdPreset(
+        id: String,
+        updatedAtMillis: Long,
+    ): BoardDocument =
+        BoardDocument(
+            id = id,
+            title = "Sync Tenant Schema",
+            mode = BoardMode.ERD,
+            quad = CornerQuad.DEFAULT_SKEWED,
+            nodes =
+                listOf(
+                    FlowNode("U", "TENANT_USER", NodeShape.DATABASE, 0, 0),
+                    FlowNode("B", "BOARD_CAPTURE", NodeShape.RECTANGLE, 1, 0),
+                    FlowNode("N", "DIAGRAM_NODE", NodeShape.RECTANGLE, 2, 0),
+                    FlowNode("X", "EXPORT_BATCH", NodeShape.STADIUM, 2, 1),
+                ),
+            edges =
+                listOf(
+                    FlowEdge("r1", "U", "B", "owns"),
+                    FlowEdge("r2", "B", "N", "contains"),
+                    FlowEdge("r3", "B", "X", "exports"),
+                ),
+            table =
+                TableGrid(
+                    headers = listOf("Entity", "Primary Key", "Relation"),
+                    rows =
+                        listOf(
+                            listOf("TENANT_USER", "uid", "1:N captures"),
+                            listOf("BOARD_CAPTURE", "board_id", "1:N nodes"),
+                            listOf("DIAGRAM_NODE", "node_id", "N:1 capture"),
+                            listOf("EXPORT_BATCH", "batch_id", "N:1 capture"),
+                        ),
+                ),
+            sourcePreset = SampleBoardPreset.MICROSERVICE_ERD,
+            updatedAtMillis = updatedAtMillis,
+        )
 }

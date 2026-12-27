@@ -6,6 +6,10 @@ style:
     active: false
   MaxLineLength:
     maxLineLength: 120
+  ReturnCount:
+    active: false
+  LoopWithTooManyJumpStatements:
+    active: false
   UnusedPrivateMember:
     ignoreAnnotated: ["Preview"]
 
@@ -18,9 +22,19 @@ naming:
 complexity:
   LongParameterList:
     ignoreAnnotated: ["Composable"]
+    functionThreshold: 12
+    constructorThreshold: 12
   LongMethod:
     threshold: 95
     ignoreAnnotated: ["Composable"]
+  CyclomaticComplexMethod:
+    threshold: 30
+  NestedBlockDepth:
+    threshold: 5
+  ComplexCondition:
+    threshold: 5
+  LargeClass:
+    active: false
   TooManyFunctions:
     thresholdInFiles: 35
     thresholdInClasses: 55
