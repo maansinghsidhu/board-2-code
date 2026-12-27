@@ -4,13 +4,16 @@ import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import com.northfield.board2code.MainActivity
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
 
 @RunWith(RobolectricTestRunner::class)
+@Config(qualifiers = "w411dp-h915dp")
 class BoardWorkspaceRobolectricTest {
     @get:Rule
     val composeRule = createAndroidComposeRule<MainActivity>()
@@ -37,7 +40,7 @@ class BoardWorkspaceRobolectricTest {
     @Test
     fun settingsProPreviewToggleUnlocksProBadge() {
         composeRule.onNodeWithTag("btn_open_settings").performClick()
-        composeRule.onNodeWithTag("switch_pro_preview").assertIsDisplayed()
+        composeRule.onNodeWithTag("switch_pro_preview").performScrollTo().assertIsDisplayed()
         composeRule.onNodeWithTag("switch_pro_preview").performClick()
         composeRule.waitForIdle()
     }
