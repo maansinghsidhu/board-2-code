@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Board2Code</string>
+    <string name="shortcut_scan_board_short">Whiteboard scannen</string>
+    <string name="shortcut_scan_board_long">Whiteboard-Diagramm erfassen &amp; konvertieren</string>
+    <string name="shortcut_scan_table_short">Tabelle scannen</string>
+    <string name="shortcut_scan_table_long">Tabelle in CSV &amp; Markdown erfassen</string>
+    <string name="tile_scan_board">Whiteboard scannen</string>
+    <string name="widget_name">Board2Code Zwischenablage</string>
+    <string name="widget_subtitle">Letzter Whiteboard-Entwurf</string>
+    <string name="widget_action_scan">Whiteboard scannen</string>
+    <string name="widget_action_table">Tabelle scannen</string>
+
+    <string name="mode_flowchart">Flussdiagramm</string>
+    <string name="mode_table">Tabellengitter</string>
+    <string name="mode_erd">ERD</string>
+
+    <string name="format_mermaid">Mermaid</string>
+    <string name="format_markdown">Markdown</string>
+    <string name="format_csv">CSV</string>
+    <string name="format_plantuml">PlantUML</string>
+
+    <string name="tab_code_editor">Code</string>
+    <string name="tab_visual_editor">Knoten / Zellen</string>
+
+    <string name="action_capture">Aufnehmen</string>
+    <string name="action_scan_ocr">Whiteboard scannen</string>
+    <string name="action_ai_parse">KI-Topologie (Pro)</string>
+    <string name="action_copy">Kopieren</string>
+    <string name="action_share">Teilen</string>
+    <string name="action_save_board">Speichern</string>
+    <string name="action_export_zip">ZIP-Paket</string>
+    <string name="action_export_pdf">PDF-Bericht</string>
+    <string name="action_reset_quad">Quad zurücksetzen</string>
+    <string name="action_split_cycle">Bereich anpassen</string>
+    <string name="action_close">Schließen</string>
+    <string name="action_delete">Löschen</string>
+    <string name="action_retry">Wiederholen</string>
+    <string name="action_restore_purchases">Käufe wiederherstellen</string>
+    <string name="action_upgrade_pro">Pro freischalten</string>
+
+    <string name="cd_board_history">Board-Verlauf</string>
+    <string name="cd_settings">Einstellungen &amp; Synchronisierung</string>
+    <string name="cd_pro_status">Pro-Status</string>
+    <string name="cd_glare_toggle">Blendungsfilter umschalten</string>
+    <string name="cd_preview_toggle">Entzerrungs-Vorschau umschalten</string>
+    <string name="cd_add_node">Knoten hinzufügen</string>
+    <string name="cd_add_row">Tabellenzeile hinzufügen</string>
+    <string name="cd_remove_item">Element entfernen</string>
+
+    <string name="label_dewarped_view">Entzerrt</string>
+    <string name="label_original_view">Quad-Bearbeitung</string>
+    <string name="label_glare_on">Entblendung An</string>
+    <string name="label_glare_off">Rohfarton</string>
+    <string name="label_skew_metric">Neigung %1$d%%</string>
+    <string name="label_valid_syntax">Gültig %1$s · %2$d / %3$d</string>
+    <string name="label_syntax_error">Zeile %1$d: %2$s</string>
+    <string name="label_pro_badge">PRO</string>
+    <string name="label_free_badge">KOSTENLOS</string>
+    <string name="label_scanning">Analysiere Whiteboard…</string>
+    <string name="label_empty_nodes">Noch keine Knoten analysiert. Scannen Sie ein Board oder tippen Sie auf +, um eines hinzuzufügen.</string>
+    <string name="label_empty_table">Noch keine Tabellenzellen. Tippen Sie auf +, um eine Zeile hinzuzufügen.</string>
+    <string name="label_node_label">Knotenbezeichnung</string>
+    <string name="label_node_shape">Form</string>
+    <string name="label_edge_label">Kantenbezeichnung</string>
+    <string name="label_table_row">Zeile %1$d</string>
+    <string name="label_board_title">Board-Titel</string>
+
+    <string name="sheet_capture_title">Whiteboard erfassen oder laden</string>
+    <string name="sheet_capture_subtitle">Entzerren Sie ein Foto perspektivisch oder testen Sie integrierte Beispiel-Boards.</string>
+    <string name="capture_take_photo">Whiteboard-Foto aufnehmen</string>
+    <string name="capture_pick_gallery">Foto aus Galerie importieren</string>
+    <string name="capture_samples_header">Interaktive Beispiel-Whiteboards</string>
+    <string name="sample_auth_gateway">OAuth2-API-Gateway-Flussdiagramm</string>
+    <string name="sample_sprint_capacity">Sprint-14-Kapazitätstabelle</string>
+    <string name="sample_microservice_erd">Mandanten-Sync-Mikroservice-ERD</string>
+
+    <string name="sheet_history_title">Gespeichertes Board-Archiv</string>
+    <string name="history_search_hint">Boards durchsuchen…</string>
+    <string name="history_empty">Keine gespeicherten Boards entsprechen Ihrem Filter.</string>
+    <string name="history_free_limit_note">Der kostenlose Tarif speichert sofortigen lokalen Verlauf; Pro schaltet ZIP- &amp; PDF-Exporte sowie Cloud-Synchronisierung frei.</string>
+    <string name="history_delete_confirm_title">Gespeichertes Board löschen?</string>
+    <string name="history_delete_confirm_body">„%1$s“ aus dem lokalen Arbeitsbereichsspeicher entfernen?</string>
+
+    <string name="sheet_paywall_title">Board2Code Pro</string>
+    <string name="sheet_paywall_subtitle">Multimodale Gemini-2.5-Flash-Topologieanalyse, geräteübergreifende Synchronisierung und Architektur-PDF/ZIP-Exporte.</string>
+    <string name="paywall_feature_ai">Gemini 2.5 Flash Parser für unordentliche Handschrift &amp; ERD-Topologien</string>
+    <string name="paywall_feature_sync">Geräteübergreifende Firebase-Arbeitsbereichssynchronisierung</string>
+    <string name="paywall_feature_export">Mehrere Boards als ZIP &amp; gerenderte Vektor-PDF-Berichte exportieren</string>
+    <string name="paywall_feature_themes">Benutzerdefinierte Mermaid-Themes &amp; PlantUML-Code-Generator</string>
+    <string name="paywall_best_value">BESTER WERT</string>
+    <string name="paywall_plan_monthly">Monatliches Pro</string>
+    <string name="paywall_plan_yearly">Jährliches Pro</string>
+    <string name="paywall_plan_lifetime">Unbegrenzte Lebenszeit</string>
+    <string name="paywall_pending_notice">Der Kauf wartet auf die Bestätigung von Google Play.</string>
+    <string name="paywall_active_notice">Pro freigeschaltet — alle KI-Funktionen &amp; Stapelexporte aktiv.</string>
+
+    <string name="sheet_settings_title">Arbeitsbereich-Einstellungen &amp; Synchronisierung</string>
+    <string name="settings_appearance">Erscheinungsbild</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Hell</string>
+    <string name="settings_theme_dark">Dunkel</string>
+    <string name="settings_dynamic_color">Material You Dynamische Farbe</string>
+    <string name="settings_mermaid_theme">Standard-Mermaid-Theme (Pro)</string>
+    <string name="settings_cloud_sync">Optionale Cloud-Synchronisierung</string>
+    <string name="settings_sign_in_google">Mit Google anmelden</string>
+    <string name="settings_sign_out">Abmelden</string>
+    <string name="settings_sync_now">Arbeitsbereich jetzt synchronisieren</string>
+    <string name="settings_cloud_unavailable">Cloud-Synchronisierung wird aktiviert, wenn Google Play Services &amp; Firebase konfiguriert sind.</string>
+    <string name="settings_developer_preview">Offline- / Test-Pro-Vorschau</string>
+    <string name="settings_developer_preview_desc">Zwischen kostenlosen und Pro-Funktionen zur Offline-Überprüfung wechseln.</string>
+    <string name="settings_privacy_policy">Datenschutzrichtlinie</string>
+    <string name="cloud_web_client_missing">Die Google-Anmelde-Client-ID ist in diesem Build nicht konfiguriert.</string>
+
+    <string name="msg_copied_clipboard">%1$s-Code in die Zwischenablage kopiert</string>
+    <string name="msg_board_saved">„%1$s“ im lokalen Archiv gespeichert</string>
+    <string name="msg_import_too_large">Bild überschreitet das Sicherheitslimit von 12 MB</string>
+    <string name="msg_ocr_complete">%1$d Knoten und %2$d Tabellenzeilen extrahiert</string>
+    <string name="msg_camera_permission_needed">Kameraberechtigung ist erforderlich, um ein Whiteboard-Foto aufzunehmen</string>
+    <string name="msg_pro_required">Schalten Sie Board2Code Pro frei, um diese Funktion zu nutzen</string>
+</resources>

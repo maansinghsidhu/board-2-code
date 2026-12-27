@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Board2Code</string>
+    <string name="shortcut_scan_board_short">Scansiona lavagna</string>
+    <string name="shortcut_scan_board_long">Cattura e converti diagramma lavagna</string>
+    <string name="shortcut_scan_table_short">Scansiona tabella</string>
+    <string name="shortcut_scan_table_long">Cattura tabella in CSV &amp; Markdown</string>
+    <string name="tile_scan_board">Scansiona lavagna</string>
+    <string name="widget_name">Appunti Board2Code</string>
+    <string name="widget_subtitle">Ultimo schema lavagna</string>
+    <string name="widget_action_scan">Scansiona lavagna</string>
+    <string name="widget_action_table">Scansiona tabella</string>
+
+    <string name="mode_flowchart">Diagramma di flusso</string>
+    <string name="mode_table">Tabella a griglia</string>
+    <string name="mode_erd">ERD</string>
+
+    <string name="format_mermaid">Mermaid</string>
+    <string name="format_markdown">Markdown</string>
+    <string name="format_csv">CSV</string>
+    <string name="format_plantuml">PlantUML</string>
+
+    <string name="tab_code_editor">Codice</string>
+    <string name="tab_visual_editor">Nodi / Celle</string>
+
+    <string name="action_capture">Cattura</string>
+    <string name="action_scan_ocr">Scansiona lavagna</string>
+    <string name="action_ai_parse">Topologia IA (Pro)</string>
+    <string name="action_copy">Copia</string>
+    <string name="action_share">Condividi</string>
+    <string name="action_save_board">Salva</string>
+    <string name="action_export_zip">ZIP cumulativo</string>
+    <string name="action_export_pdf">Report PDF</string>
+    <string name="action_reset_quad">Ripristina quad</string>
+    <string name="action_split_cycle">Ridimensiona riquadro</string>
+    <string name="action_close">Chiudi</string>
+    <string name="action_delete">Elimina</string>
+    <string name="action_retry">Riprova</string>
+    <string name="action_restore_purchases">Ripristina acquisti</string>
+    <string name="action_upgrade_pro">Passa a Pro</string>
+
+    <string name="cd_board_history">Cronologia lavagne</string>
+    <string name="cd_settings">Impostazioni e sincronizzazione</string>
+    <string name="cd_pro_status">Stato Pro</string>
+    <string name="cd_glare_toggle">Attiva/disattiva rimozione riflessi</string>
+    <string name="cd_preview_toggle">Attiva/disattiva anteprima raddrizzamento</string>
+    <string name="cd_add_node">Aggiungi nodo</string>
+    <string name="cd_add_row">Aggiungi riga tabella</string>
+    <string name="cd_remove_item">Rimuovi elemento</string>
+
+    <string name="label_dewarped_view">Raddrizzato</string>
+    <string name="label_original_view">Modifica quad</string>
+    <string name="label_glare_on">Antiriflesso On</string>
+    <string name="label_glare_off">Tono grezzo</string>
+    <string name="label_skew_metric">Inclinazione %1$d%%</string>
+    <string name="label_valid_syntax">Valido %1$s · %2$d / %3$d</string>
+    <string name="label_syntax_error">Riga %1$d: %2$s</string>
+    <string name="label_pro_badge">PRO</string>
+    <string name="label_free_badge">GRATIS</string>
+    <string name="label_scanning">Analisi lavagna in corso…</string>
+    <string name="label_empty_nodes">Nessun nodo analizzato. Scansiona una lavagna o tocca + per aggiungerne uno.</string>
+    <string name="label_empty_table">Nessuna cella. Tocca + per aggiungere una riga.</string>
+    <string name="label_node_label">Etichetta nodo</string>
+    <string name="label_node_shape">Forma</string>
+    <string name="label_edge_label">Etichetta bordo</string>
+    <string name="label_table_row">Riga %1$d</string>
+    <string name="label_board_title">Titolo lavagna</string>
+
+    <string name="sheet_capture_title">Cattura o carica lavagna</string>
+    <string name="sheet_capture_subtitle">Raddrizza prospetticamente una foto o prova le lavagne campione integrate.</string>
+    <string name="capture_take_photo">Scatta foto lavagna</string>
+    <string name="capture_pick_gallery">Importa foto dalla galleria</string>
+    <string name="capture_samples_header">Lavagne campione interattive</string>
+    <string name="sample_auth_gateway">Diagramma flusso API Gateway OAuth2</string>
+    <string name="sample_sprint_capacity">Tabella capacità Sprint 14</string>
+    <string name="sample_microservice_erd">ERD microservizio sincronizzazione tenant</string>
+
+    <string name="sheet_history_title">Archivio lavagne salvate</string>
+    <string name="history_search_hint">Cerca lavagne…</string>
+    <string name="history_empty">Nessuna lavagna salvata corrisponde al filtro.</string>
+    <string name="history_free_limit_note">Il piano gratuito mantiene la cronologia locale istantanea; Pro sblocca esportazioni ZIP &amp; PDF e sync cloud.</string>
+    <string name="history_delete_confirm_title">Eliminare la lavagna salvata?</string>
+    <string name="history_delete_confirm_body">Rimuovere \"%1$s\" dallo spazio di archiviazione locale?</string>
+
+    <string name="sheet_paywall_title">Board2Code Pro</string>
+    <string name="sheet_paywall_subtitle">Analisi topologica multimodale Gemini 2.5 Flash, sync multi-dispositivo ed esportazioni PDF/ZIP di architettura.</string>
+    <string name="paywall_feature_ai">Parser Gemini 2.5 Flash per grafia disordinata e topologie ERD</string>
+    <string name="paywall_feature_sync">Sincronizzazione area di lavoro Firebase multi-dispositivo</string>
+    <string name="paywall_feature_export">Esportazione ZIP di più lavagne e report PDF vettoriali</string>
+    <string name="paywall_feature_themes">Temi Mermaid personalizzati ed emettitore codice PlantUML</string>
+    <string name="paywall_best_value">MIGLIOR VALORE</string>
+    <string name="paywall_plan_monthly">Pro mensile</string>
+    <string name="paywall_plan_yearly">Pro annuale</string>
+    <string name="paywall_plan_lifetime">Sblocco a vita</string>
+    <string name="paywall_pending_notice">Acquisto in attesa di conferma da Google Play.</string>
+    <string name="paywall_active_notice">Pro sbloccato — tutte le funzioni IA e le esportazioni batch sono attive.</string>
+
+    <string name="sheet_settings_title">Impostazioni spazio di lavoro e sync</string>
+    <string name="settings_appearance">Aspetto</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Chiaro</string>
+    <string name="settings_theme_dark">Scuro</string>
+    <string name="settings_dynamic_color">Colore dinamico Material You</string>
+    <string name="settings_mermaid_theme">Tema Mermaid predefinito (Pro)</string>
+    <string name="settings_cloud_sync">Sincronizzazione cloud opzionale</string>
+    <string name="settings_sign_in_google">Accedi con Google</string>
+    <string name="settings_sign_out">Esci</string>
+    <string name="settings_sync_now">Sincronizza spazio di lavoro ora</string>
+    <string name="settings_cloud_unavailable">La sincronizzazione cloud si attiva quando Google Play Services e Firebase sono configurati.</string>
+    <string name="settings_developer_preview">Anteprima Pro offline / test</string>
+    <string name="settings_developer_preview_desc">Passa tra le funzionalità Free e Pro per la verifica offline.</string>
+    <string name="settings_privacy_policy">Informativa sulla privacy</string>
+    <string name="cloud_web_client_missing">L\'ID client di Google Sign-In non è configurato in questa build.</string>
+
+    <string name="msg_copied_clipboard">Codice %1$s copiato negli appunti</string>
+    <string name="msg_board_saved">\"%1$s\" salvato nell'archivio locale</string>
+    <string name="msg_import_too_large">L'immagine supera il limite di sicurezza di 12 MB</string>
+    <string name="msg_ocr_complete">Estratti %1$d nodi e %2$d righe di tabella</string>
+    <string name="msg_camera_permission_needed">L'autorizzazione della fotocamera è necessaria per catturare una foto della lavagna</string>
+    <string name="msg_pro_required">Sblocca Board2Code Pro per utilizzare questa funzione</string>
+</resources>

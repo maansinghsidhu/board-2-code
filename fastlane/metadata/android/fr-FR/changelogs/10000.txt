@@ -1,0 +1,1 @@
+Version initiale de Board2Code : redresseur de perspective à 4 points, OCR local et exports Pro Gemini Flash.

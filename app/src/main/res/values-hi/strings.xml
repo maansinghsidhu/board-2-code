@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Board2Code</string>
+    <string name="shortcut_scan_board_short">बोर्ड स्कैन करें</string>
+    <string name="shortcut_scan_board_long">वाइटबोर्ड आरेख कैप्चर और कनवर्ट करें</string>
+    <string name="shortcut_scan_table_short">तालिका स्कैन</string>
+    <string name="shortcut_scan_table_long">तालिका को CSV और Markdown में बदलें</string>
+    <string name="tile_scan_board">बोर्ड स्कैन करें</string>
+    <string name="widget_name">Board2Code क्लिपबोर्ड</string>
+    <string name="widget_subtitle">नवीनतम वाइटबोर्ड ब्लूप्रिंट</string>
+    <string name="widget_action_scan">बोर्ड स्कैन करें</string>
+    <string name="widget_action_table">तालिका स्कैन</string>
+
+    <string name="mode_flowchart">फ़्लोचार्ट</string>
+    <string name="mode_table">तालिका ग्रिड</string>
+    <string name="mode_erd">ईआरडी (ERD)</string>
+
+    <string name="format_mermaid">Mermaid</string>
+    <string name="format_markdown">Markdown</string>
+    <string name="format_csv">CSV</string>
+    <string name="format_plantuml">PlantUML</string>
+
+    <string name="tab_code_editor">कोड</string>
+    <string name="tab_visual_editor">नोड्स / सेल</string>
+
+    <string name="action_capture">कैप्चर करें</string>
+    <string name="action_scan_ocr">बोर्ड स्कैन करें</string>
+    <string name="action_ai_parse">AI टोपोलॉजी (Pro)</string>
+    <string name="action_copy">कॉपी करें</string>
+    <string name="action_share">शेयर करें</string>
+    <string name="action_save_board">सहेजें</string>
+    <string name="action_export_zip">बैच ZIP</string>
+    <string name="action_export_pdf">PDF रिपोर्ट</string>
+    <string name="action_reset_quad">क्वाड रीसेट करें</string>
+    <string name="action_split_cycle">पैन आकार बदलें</string>
+    <string name="action_close">बंद करें</string>
+    <string name="action_delete">हटाएं</string>
+    <string name="action_retry">पुनः प्रयास करें</string>
+    <string name="action_restore_purchases">खरीदारी पुनर्स्थापित करें</string>
+    <string name="action_upgrade_pro">Pro में अपग्रेड करें</string>
+
+    <string name="cd_board_history">बोर्ड इतिहास</string>
+    <string name="cd_settings">सेटिंग्स और सिंक</string>
+    <string name="cd_pro_status">Pro स्थिति</string>
+    <string name="cd_glare_toggle">चमक (Glare) हटाना टॉगल करें</string>
+    <string name="cd_preview_toggle">डेवार्प पूर्वावलोकन टॉगल करें</string>
+    <string name="cd_add_node">नोड जोड़ें</string>
+    <string name="cd_add_row">तालिका पंक्ति जोड़ें</string>
+    <string name="cd_remove_item">आइटम हटाएं</string>
+
+    <string name="label_dewarped_view">डेवार्प किया गया</string>
+    <string name="label_original_view">क्वाड संपादन</string>
+    <string name="label_glare_on">चमक-विरोधी चालू</string>
+    <string name="label_glare_off">रॉ टोन</string>
+    <string name="label_skew_metric">तिरछापन %1$d%%</string>
+    <string name="label_valid_syntax">मान्य %1$s · %2$d / %3$d</string>
+    <string name="label_syntax_error">पंक्ति %1$d: %2$s</string>
+    <string name="label_pro_badge">PRO</string>
+    <string name="label_free_badge">FREE</string>
+    <string name="label_scanning">वाइटबोर्ड का विश्लेषण किया जा रहा है…</string>
+    <string name="label_empty_nodes">अभी तक कोई नोड पार्स नहीं हुआ। बोर्ड स्कैन करें या जोड़ने के लिए + दबाएं।</string>
+    <string name="label_empty_table">अभी तक कोई तालिका सेल नहीं है। पंक्ति जोड़ने के लिए + दबाएं।</string>
+    <string name="label_node_label">नोड लेबल</string>
+    <string name="label_node_shape">आकार</string>
+    <string name="label_edge_label">एज (Edge) लेबल</string>
+    <string name="label_table_row">पंक्ति %1$d</string>
+    <string name="label_board_title">बोर्ड शीर्षक</string>
+
+    <string name="sheet_capture_title">वाइटबोर्ड कैप्चर या लोड करें</string>
+    <string name="sheet_capture_subtitle">फ़ोटो को सीधा करें या अंतर्निहित ब्लूप्रिंट बोर्डों के साथ परीक्षण करें।</string>
+    <string name="capture_take_photo">वाइटबोर्ड की फोटो लें</string>
+    <string name="capture_pick_gallery">गैलरी से फोटो आयात करें</string>
+    <string name="capture_samples_header">इंटरेक्टिव नमूना वाइटबोर्ड</string>
+    <string name="sample_auth_gateway">OAuth2 API गेटवे फ़्लोचार्ट</string>
+    <string name="sample_sprint_capacity">स्प्रिंट 14 क्षमता तालिका</string>
+    <string name="sample_microservice_erd">टेनेंट सिंक माइक्रोसर्विस ERD</string>
+
+    <string name="sheet_history_title">सहेजे गए बोर्ड आर्काइव</string>
+    <string name="history_search_hint">बोर्ड खोजें…</string>
+    <string name="history_empty">आपके फ़िल्टर से कोई सहेजा हुआ बोर्ड मेल नहीं खाता।</string>
+    <string name="history_free_limit_note">मुफ़्त टियर त्वरित स्थानीय इतिहास रखता है; प्रो बैच ZIP और PDF निर्यात तथा क्लाउड सिंक को अनलॉक करता है।</string>
+    <string name="history_delete_confirm_title">सहेजा हुआ बोर्ड हटाएं?</string>
+    <string name="history_delete_confirm_body">स्थानीय कार्यक्षेत्र संग्रहण से \"%1$s\" हटाएं?</string>
+
+    <string name="sheet_paywall_title">Board2Code Pro</string>
+    <string name="sheet_paywall_subtitle">मल्टीमोडल जेमिनी 2.5 फ्लैश टोपोलॉजी पार्सिंग, मल्टी-डिफ़ाइस सिंक, और आर्किटेक्चर PDF/ZIP निर्यात।</string>
+    <string name="paywall_feature_ai">जेमिनी 2.5 फ्लैश गंदी लिखावट और ERD टोपोलॉजी पार्सर</string>
+    <string name="paywall_feature_sync">मल्टी-डिफ़ाइस फ़ायरबेस कार्यक्षेत्र सिंक</string>
+    <string name="paywall_feature_export">बैच बहु-बोर्ड ZIP और रेंडर की गई वेक्टर PDF रिपोर्ट</string>
+    <string name="paywall_feature_themes">कस्टम Mermaid थीम और PlantUML कोड एमीटर</string>
+    <string name="paywall_best_value">सर्वोत्तम मूल्य</string>
+    <string name="paywall_plan_monthly">मासिक Pro</string>
+    <string name="paywall_plan_yearly">वार्षिक Pro</string>
+    <string name="paywall_plan_lifetime">आजीवन अनलॉक</string>
+    <string name="paywall_pending_notice">खरीदारी Google Play से पुष्टि की प्रतीक्षा कर रही है।</string>
+    <string name="paywall_active_notice">Pro अनलॉक हो गया — सभी क्लाउड AI और बैच निर्यात सक्रिय हैं।</string>
+
+    <string name="sheet_settings_title">कार्यक्षेत्र सेटिंग्स और सिंक</string>
+    <string name="settings_appearance">दिखावट</string>
+    <string name="settings_theme_system">सिस्टम</string>
+    <string name="settings_theme_light">हल्का (Light)</string>
+    <string name="settings_theme_dark">गहरा (Dark)</string>
+    <string name="settings_dynamic_color">मटेरियल यू डायनेमिक कलर</string>
+    <string name="settings_mermaid_theme">डिफ़ॉल्ट Mermaid थीम (Pro)</string>
+    <string name="settings_cloud_sync">वैकल्पिक क्लाउड सिंक</string>
+    <string name="settings_sign_in_google">Google से साइन इन करें</string>
+    <string name="settings_sign_out">साइन आउट करें</string>
+    <string name="settings_sync_now">कार्यक्षेत्र अभी सिंक करें</string>
+    <string name="settings_cloud_unavailable">जब Google Play सेवाएँ और फ़ायरबेस कॉन्फ़िगर होते हैं, तब क्लाउड सिंक सक्रिय होता है।</string>
+    <string name="settings_developer_preview">ऑफ़लाइन / परीक्षण Pro पूर्वावलोकन</string>
+    <string name="settings_developer_preview_desc">ऑफ़लाइन सत्यापन के लिए Free और Pro क्षमताओं के बीच स्विच करें।</string>
+    <string name="settings_privacy_policy">गोपनीयता नीति</string>
+    <string name="cloud_web_client_missing">इस बिल्ड में Google साइन-इन क्लाइंट आईडी कॉन्फ़िगर नहीं है।</string>
+
+    <string name="msg_copied_clipboard">%1$s कोड क्लिपबोर्ड पर कॉपी किया गया</string>
+    <string name="msg_board_saved">स्थानीय आर्काइव में \"%1$s\" सहेजा गया</string>
+    <string name="msg_import_too_large">छवि 12 MB सुरक्षा सीमा से अधिक है</string>
+    <string name="msg_ocr_complete">%1$d नोड और %2$d तालिका पंक्तियाँ निकाली गईं</string>
+    <string name="msg_camera_permission_needed">वाइटबोर्ड फोटो कैप्चर करने के लिए कैमरे की अनुमति आवश्यक है</string>
+    <string name="msg_pro_required">इस सुविधा का उपयोग करने के लिए Board2Code Pro अनलॉक करें</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="scan_board"
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_scan"
+        android:shortcutShortLabel="@string/shortcut_scan_board_short"
+        android:shortcutLongLabel="@string/shortcut_scan_board_long">
+        <intent
+            android:action="com.northfield.board2code.ACTION_SCAN_BOARD"
+            android:targetPackage="com.northfield.board2code"
+            android:targetClass="com.northfield.board2code.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="scan_table"
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_scan"
+        android:shortcutShortLabel="@string/shortcut_scan_table_short"
+        android:shortcutLongLabel="@string/shortcut_scan_table_long">
+        <intent
+            android:action="com.northfield.board2code.ACTION_SCAN_TABLE"
+            android:targetPackage="com.northfield.board2code"
+            android:targetClass="com.northfield.board2code.MainActivity" />
+    </shortcut>
+</shortcuts>

@@ -1,0 +1,19 @@
+Verwandeln Sie unordentliche Whiteboard-Fotos in sekundenschnelle in entwicklerfertige Mermaid.js-Diagramme, GitHub-Markdown-Tabellen und saubere RFC-4180-CSV-Dateien.
+
+Board2Code kombiniert einen interaktiven 4-Punkt-Perspektiven-Entzerrer mit Blendungsunterdrückung und einem geteilten Code-Inspektor, der speziell für Ingenieure, Architekten und Produktteams entwickelt wurde.
+
+WICHTIGE OFFLINE-FUNKTIONEN (KOSTENLOS, KEINE WERBUNG, KEIN ANMELDEZWANG)
+• 4-Punkt-Whiteboard-Entzerrer: Präzise Eckmarkierungen verschieben, um schräge Aufnahmen zu begradigen und Deckenreflexionen zu entfernen.
+• On-Device-Tabellen- & Flussdiagramm-OCR: Extrahiert Tabellengitter in Markdown und CSV oder gruppiert Boxen und Rauten in Mermaid-Flussdiagramme.
+• Geteilter Live-Inspektor: Syntaxhervorgehobener JetBrains-Mono-Editor mit Echtzeit-Validierung und Schnellbearbeitung für Knoten und Zellen.
+• Sofortige lokale Exporte: In die Zwischenablage kopieren oder .mmd-, .md- und .csv-Dateien direkt per Android-Teilen-Menü weitergeben.
+• Native Android-Superkräfte: App-Verknüpfungen (Whiteboard/Tabelle scannen), Schnellzugriffskachel, Bild-Teilen-Ziel und Jetpack-Glance-Widget.
+
+BOARD2CODE PRO
+• Gemini 2.5 Flash Multimodaler Topologie-Parser: Konvertiert handgezeichnete Pfeile, Swimlanes und ERDs in validiertes Mermaid.js & PlantUML.
+• Geräteübergreifende Cloud-Synchronisierung: Optionales Google-Konto synchronisiert Ihr Diagrammarchiv sicher zwischen Geräten.
+• ZIP- & Architektur-PDF-Export: Mehrere Boards als ZIP bündeln oder formatierten Vektor-PDF-Prüfbericht generieren.
+• Benutzerdefinierte Mermaid-Themes: Diagramme mit Blueprint-, Dark-Slate-, Neutral-Mono- oder Emerald-Grid-Stil exportieren.
+
+DATENSCHUTZ AN ERSTER STELLE
+Die Kernfunktionen arbeiten zu 100 % offline ohne Werbung und ohne erzwungene Anmeldung.

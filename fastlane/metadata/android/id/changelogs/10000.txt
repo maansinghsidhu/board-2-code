@@ -1,0 +1,6 @@
+Rilis komersial awal Board2Code:
+- Dewarper perspektif 4-titik interaktif & penghapusan silau
+- OCR on-device untuk flowchart, ERD, dan tabel ke Mermaid, Markdown, & CSV
+- Editor kode split-pane dengan penyorotan sintaksis
+- Pro Gemini 2.5 Flash topology parser, ekspor ZIP/PDF & sinkronisasi cloud
+- Widget Glance, Quick Settings Tile & App Shortcuts

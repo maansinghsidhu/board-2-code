@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Board2Code</string>
+    <string name="shortcut_scan_board_short">Scanner tableau</string>
+    <string name="shortcut_scan_board_long">Capturer et convertir un diagramme de tableau</string>
+    <string name="shortcut_scan_table_short">Scanner tableau</string>
+    <string name="shortcut_scan_table_long">Capturer un tableau en CSV et Markdown</string>
+    <string name="tile_scan_board">Scanner tableau</string>
+    <string name="widget_name">Presse-papiers Board2Code</string>
+    <string name="widget_subtitle">Dernier plan de tableau</string>
+    <string name="widget_action_scan">Scanner tableau</string>
+    <string name="widget_action_table">Scanner tableau</string>
+
+    <string name="mode_flowchart">Organigramme</string>
+    <string name="mode_table">Grille de tableau</string>
+    <string name="mode_erd">ERD</string>
+
+    <string name="format_mermaid">Mermaid</string>
+    <string name="format_markdown">Markdown</string>
+    <string name="format_csv">CSV</string>
+    <string name="format_plantuml">PlantUML</string>
+
+    <string name="tab_code_editor">Code</string>
+    <string name="tab_visual_editor">Nœuds / Cellules</string>
+
+    <string name="action_capture">Capturer</string>
+    <string name="action_scan_ocr">Scanner tableau</string>
+    <string name="action_ai_parse">Topologie IA (Pro)</string>
+    <string name="action_copy">Copier</string>
+    <string name="action_share">Partager</string>
+    <string name="action_save_board">Enregistrer</string>
+    <string name="action_export_zip">ZIP par lot</string>
+    <string name="action_export_pdf">Rapport PDF</string>
+    <string name="action_reset_quad">Réinitialiser le quad</string>
+    <string name="action_split_cycle">Redimensionner</string>
+    <string name="action_close">Fermer</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_retry">Réessayer</string>
+    <string name="action_restore_purchases">Restaurer les achats</string>
+    <string name="action_upgrade_pro">Passer à Pro</string>
+
+    <string name="cd_board_history">Historique des tableaux</string>
+    <string name="cd_settings">Paramètres et synchronisation</string>
+    <string name="cd_pro_status">Statut Pro</string>
+    <string name="cd_glare_toggle">Alterner la suppression des reflets</string>
+    <string name="cd_preview_toggle">Alterner l\'aperçu du redressement</string>
+    <string name="cd_add_node">Ajouter un nœud</string>
+    <string name="cd_add_row">Ajouter une ligne</string>
+    <string name="cd_remove_item">Supprimer l\'élément</string>
+
+    <string name="label_dewarped_view">Redressé</string>
+    <string name="label_original_view">Édition du quad</string>
+    <string name="label_glare_on">Anti-reflets actif</string>
+    <string name="label_glare_off">Ton brut</string>
+    <string name="label_skew_metric">Inclinaison %1$d%%</string>
+    <string name="label_valid_syntax">Valide %1$s · %2$d / %3$d</string>
+    <string name="label_syntax_error">Ligne %1$d : %2$s</string>
+    <string name="label_pro_badge">PRO</string>
+    <string name="label_free_badge">GRATUIT</string>
+    <string name="label_scanning">Analyse du tableau…</string>
+    <string name="label_empty_nodes">Aucun nœud analysé. Scannez un tableau ou appuyez sur +.</string>
+    <string name="label_empty_table">Aucune cellule. Appuyez sur + pour ajouter une ligne.</string>
+    <string name="label_node_label">Libellé du nœud</string>
+    <string name="label_node_shape">Forme</string>
+    <string name="label_edge_label">Libellé du bord</string>
+    <string name="label_table_row">Ligne %1$d</string>
+    <string name="label_board_title">Titre du tableau</string>
+
+    <string name="sheet_capture_title">Capturer ou charger un tableau</string>
+    <string name="sheet_capture_subtitle">Redressez la perspective d\'une photo ou testez des modèles intégrés.</string>
+    <string name="capture_take_photo">Prendre une photo du tableau</string>
+    <string name="capture_pick_gallery">Importer depuis la galerie</string>
+    <string name="capture_samples_header">Tableaux d\'exemple interactifs</string>
+    <string name="sample_auth_gateway">Flux de passerelle API OAuth2</string>
+    <string name="sample_sprint_capacity">Tableau de capacité du Sprint 14</string>
+    <string name="sample_microservice_erd">ERD du microservice de synchronisation</string>
+
+    <string name="sheet_history_title">Archives des tableaux</string>
+    <string name="history_search_hint">Rechercher des tableaux…</string>
+    <string name="history_empty">Aucun tableau enregistré ne correspond à votre filtre.</string>
+    <string name="history_free_limit_note">La version gratuite conserve l\'historique local ; Pro débloque les exports ZIP/PDF et la sync cloud.</string>
+    <string name="history_delete_confirm_title">Supprimer le tableau ?</string>
+    <string name="history_delete_confirm_body">Retirer \"%1$s\" du stockage local ?</string>
+
+    <string name="sheet_paywall_title">Board2Code Pro</string>
+    <string name="sheet_paywall_subtitle">Analyse de topologie par Gemini 2.5 Flash, synchronisation multi-appareil et exports PDF/ZIP.</string>
+    <string name="paywall_feature_ai">Analyseur de topologie ERD &amp; écriture manuscrite par Gemini 2.5 Flash</string>
+    <string name="paywall_feature_sync">Synchronisation Firebase multi-appareil</string>
+    <string name="paywall_feature_export">Exports ZIP par lot et rapports PDF vectoriels</string>
+    <string name="paywall_feature_themes">Thèmes Mermaid personnalisés &amp; émetteur PlantUML</string>
+    <string name="paywall_best_value">MEILLEURE OFFRE</string>
+    <string name="paywall_plan_monthly">Pro mensuel</string>
+    <string name="paywall_plan_yearly">Pro annuel</string>
+    <string name="paywall_plan_lifetime">Achat définitif</string>
+    <string name="paywall_pending_notice">Achat en attente de confirmation par Google Play.</string>
+    <string name="paywall_active_notice">Pro débloqué — IA cloud et exports par lot actifs.</string>
+
+    <string name="sheet_settings_title">Paramètres et synchronisation</string>
+    <string name="settings_appearance">Apparence</string>
+    <string name="settings_theme_system">Système</string>
+    <string name="settings_theme_light">Clair</string>
+    <string name="settings_theme_dark">Sombre</string>
+    <string name="settings_dynamic_color">Couleur dynamique Material You</string>
+    <string name="settings_mermaid_theme">Thème Mermaid par défaut (Pro)</string>
+    <string name="settings_cloud_sync">Synchronisation cloud optionnelle</string>
+    <string name="settings_sign_in_google">Se connecter avec Google</string>
+    <string name="settings_sign_out">Se déconnecter</string>
+    <string name="settings_sync_now">Synchroniser maintenant</string>
+    <string name="settings_cloud_unavailable">La sync cloud s'active lorsque Google Play Services et Firebase sont configurés.</string>
+    <string name="settings_developer_preview">Aperçu hors-ligne / Test Pro</string>
+    <string name="settings_developer_preview_desc">Basculez entre les modes Free et Pro pour les tests.</string>
+    <string name="settings_privacy_policy">Politique de confidentialité</string>
+    <string name="cloud_web_client_missing">L'ID client Google Sign-In n'est pas configuré dans cette version.</string>
+
+    <string name="msg_copied_clipboard">Code %1$s copié dans le presse-papiers</string>
+    <string name="msg_board_saved">\"%1$s\" enregistré dans les archives</string>
+    <string name="msg_import_too_large">L'image dépasse la limite de sécurité de 12 Mo</string>
+    <string name="msg_ocr_complete">Extraction de %1$d nœuds et %2$d lignes de tableau</string>
+    <string name="msg_camera_permission_needed">L'autorisation de la caméra est requise pour capturer une photo</string>
+    <string name="msg_pro_required">Débloquez Board2Code Pro pour utiliser cette fonctionnalité</string>
+</resources>

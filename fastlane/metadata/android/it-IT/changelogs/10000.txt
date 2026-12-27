@@ -1,0 +1,6 @@
+Prima release commerciale di Board2Code:
+- Raddrizzatore prospettico a 4 punti interattivo e rimozione riflessi
+- OCR locale per diagrammi di flusso, ERD e tabelle in Mermaid, Markdown e CSV
+- Appunti con riquadro diviso, evidenziazione sintassi ed editor visivo
+- Parser topologico Pro Gemini 2.5 Flash, PlantUML, esportazione ZIP/PDF e sync cloud
+- Widget Glance, riquadro impostazioni rapide e scorciatoie app

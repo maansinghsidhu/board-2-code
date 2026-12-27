@@ -1,0 +1,19 @@
+Turn messy whiteboard photos into developer-ready Mermaid.js diagrams, GitHub-flavored Markdown tables, and clean RFC-4180 CSV in seconds.
+
+Board2Code combines an interactive 4-point perspective homography dewarper with glare suppression and a split-pane code inspector built specifically for engineers, architects, and product teams.
+
+CORE OFFLINE FEATURES (FREE, ZERO ADS, NO SIGN-UP WALL)
+• 4-Point Whiteboard Dewarper: Drag precision corner reticles to flatten angled shots and remove overhead glare.
+• On-Device Table & Flowchart OCR: Extracts grid tables into Markdown and formula-safe CSV, or clusters boxes and decision diamonds into Mermaid flowcharts.
+• Live Split-Pane Inspector: Syntax-highlighted JetBrains Mono editor with real-time validation plus an inline Node/Cell quick-editor.
+• Instant Local Exports: Copy to clipboard or share .mmd, .md, and .csv files directly via Android Share Sheet.
+• Native Android Superpowers: App Shortcuts (Scan Board / Scan Table), Quick Settings Tile, incoming image Share target, and Jetpack Glance Home Screen Widget.
+
+BOARD2CODE PRO
+• Gemini 2.5 Flash Multimodal Topology Parser: Converts messy hand-drawn arrows, swimlanes, and ERDs into validated Mermaid.js & PlantUML.
+• Multi-Device Cloud Workspace Sync: Optional Google Sign-In syncing your diagram archive securely across devices.
+• Batch ZIP & Architecture PDF Export: Package multiple boards into a ZIP archive or generate a formatted vector PDF review report.
+• Custom Mermaid Themes: Export diagrams with Blueprint, Dark Slate, Neutral Mono, or Emerald Grid styling.
+
+PRIVACY FIRST
+Core whiteboard capture, perspective rectification, and code generation work 100% offline with zero ads and zero forced login.

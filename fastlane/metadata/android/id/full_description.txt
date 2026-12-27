@@ -1,0 +1,10 @@
+Board2Code mengubah foto papan tulis, diagram alir, ERD, dan tabel menjadi diagram Mermaid.js, tabel Markdown, dan CSV bersih dalam hitungan detik.
+
+FITUR UTAMA:
+• Dewarper Perspektif 4-Titik: Ratakan sudut dan hapus silau cahaya dengan mudah.
+• OCR Perangkat Lokal: Ekstrak tabel dan bagan alir secara offline tanpa perlu masuk akun.
+• Editor Kode Panel Terbelah: Editor JetBrains Mono dengan penyorotan sintaksis langsung.
+• Board2Code Pro: Pengurai topologi Gemini 2.5 Flash, sinkronisasi cloud Firebase, dan ekspor batch ZIP/PDF.
+• Fitur Android Asli: Pintasan aplikasi, ubin pengaturan cepat, dan widget Glance.
+
+Privasi utama, 100% offline, tanpa iklan!

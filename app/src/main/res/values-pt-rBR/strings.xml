@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Board2Code</string>
+    <string name="shortcut_scan_board_short">Escanear quadro</string>
+    <string name="shortcut_scan_board_long">Capturar e converter diagrama de quadro</string>
+    <string name="shortcut_scan_table_short">Escanear tabela</string>
+    <string name="shortcut_scan_table_long">Capturar tabela para CSV e Markdown</string>
+    <string name="tile_scan_board">Escanear quadro</string>
+    <string name="widget_name">Área de transferência Board2Code</string>
+    <string name="widget_subtitle">Último blueprint de quadro</string>
+    <string name="widget_action_scan">Escanear quadro</string>
+    <string name="widget_action_table">Escanear tabela</string>
+
+    <string name="mode_flowchart">Fluxograma</string>
+    <string name="mode_table">Grade de tabela</string>
+    <string name="mode_erd">ERD</string>
+
+    <string name="format_mermaid">Mermaid</string>
+    <string name="format_markdown">Markdown</string>
+    <string name="format_csv">CSV</string>
+    <string name="format_plantuml">PlantUML</string>
+
+    <string name="tab_code_editor">Código</string>
+    <string name="tab_visual_editor">Nós / Células</string>
+
+    <string name="action_capture">Capturar</string>
+    <string name="action_scan_ocr">Escanear quadro</string>
+    <string name="action_ai_parse">Topologia IA (Pro)</string>
+    <string name="action_copy">Copiar</string>
+    <string name="action_share">Compartilhar</string>
+    <string name="action_save_board">Salvar</string>
+    <string name="action_export_zip">ZIP em lote</string>
+    <string name="action_export_pdf">Relatório PDF</string>
+    <string name="action_reset_quad">Redefinir quadrilátero</string>
+    <string name="action_split_cycle">Redimensionar painel</string>
+    <string name="action_close">Fechar</string>
+    <string name="action_delete">Excluir</string>
+    <string name="action_retry">Tentar novamente</string>
+    <string name="action_restore_purchases">Restaurar compras</string>
+    <string name="action_upgrade_pro">Atualizar para Pro</string>
+
+    <string name="cd_board_history">Histórico de quadros</string>
+    <string name="cd_settings">Configurações e sincronização</string>
+    <string name="cd_pro_status">Status Pro</string>
+    <string name="cd_glare_toggle">Alternar remoção de reflexo</string>
+    <string name="cd_preview_toggle">Alternar visualização de correção</string>
+    <string name="cd_add_node">Adicionar nó</string>
+    <string name="cd_add_row">Adicionar linha de tabela</string>
+    <string name="cd_remove_item">Remover item</string>
+
+    <string name="label_dewarped_view">Corrigido</string>
+    <string name="label_original_view">Edição de quad</string>
+    <string name="label_glare_on">Antirreflexo ligado</string>
+    <string name="label_glare_off">Tom original</string>
+    <string name="label_skew_metric">Inclinação %1$d%%</string>
+    <string name="label_valid_syntax">Válido %1$s · %2$d / %3$d</string>
+    <string name="label_syntax_error">Linha %1$d: %2$s</string>
+    <string name="label_pro_badge">PRO</string>
+    <string name="label_free_badge">GRÁTIS</string>
+    <string name="label_scanning">Analisando quadro…</string>
+    <string name="label_empty_nodes">Nenhum nó analisado ainda. Escaneie um quadro ou toque em + para adicionar um.</string>
+    <string name="label_empty_table">Nenhuma célula ainda. Toque em + para adicionar uma linha.</string>
+    <string name="label_node_label">Rótulo do nó</string>
+    <string name="label_node_shape">Forma</string>
+    <string name="label_edge_label">Rótulo da borda</string>
+    <string name="label_table_row">Linha %1$d</string>
+    <string name="label_board_title">Título do quadro</string>
+
+    <string name="sheet_capture_title">Capturar ou carregar quadro</string>
+    <string name="sheet_capture_subtitle">Corrija a perspectiva de uma foto ou teste com quadros de exemplo integrados.</string>
+    <string name="capture_take_photo">Tirar foto do quadro</string>
+    <string name="capture_pick_gallery">Importar foto da galeria</string>
+    <string name="capture_samples_header">Quadros de amostra interativos</string>
+    <string name="sample_auth_gateway">Fluxo de gateway API OAuth2</string>
+    <string name="sample_sprint_capacity">Tabela de capacidade do Sprint 14</string>
+    <string name="sample_microservice_erd">ERD de microsserviço de sincronização de tenants</string>
+
+    <string name="sheet_history_title">Arquivo de quadros salvos</string>
+    <string name="history_search_hint">Pesquisar quadros…</string>
+    <string name="history_empty">Nenhum quadro salvo corrisponde ao seu filtro.</string>
+    <string name="history_free_limit_note">O nível gratuito mantém histórico local instantâneo; o Pro desbloqueia exportações ZIP/PDF em lote e sincronização na nuvem.</string>
+    <string name="history_delete_confirm_title">Excluir quadro salvo?</string>
+    <string name="history_delete_confirm_body">Remover \"%1$s\" do armazenamento local do workspace?</string>
+
+    <string name="sheet_paywall_title">Board2Code Pro</string>
+    <string name="sheet_paywall_subtitle">Análise de topologia multimodal com Gemini 2.5 Flash, sincronização entre dispositivos e exportações de arquitetura em PDF/ZIP.</string>
+    <string name="paywall_feature_ai">Parser de topologia ERD e escrita à mão com Gemini 2.5 Flash</string>
+    <string name="paywall_feature_sync">Sincronização de workspace Firebase entre dispositivos</string>
+    <string name="paywall_feature_export">Arquivos ZIP em lote e relatórios PDF vetoriais formatados</string>
+    <string name="paywall_feature_themes">Temas Mermaid personalizados e emissor de código PlantUML</string>
+    <string name="paywall_best_value">MELHOR VALOR</string>
+    <string name="paywall_plan_monthly">Pro mensal</string>
+    <string name="paywall_plan_yearly">Pro anual</string>
+    <string name="paywall_plan_lifetime">Desbloqueio vitalício</string>
+    <string name="paywall_pending_notice">A compra está pendente de confirmação do Google Play.</string>
+    <string name="paywall_active_notice">Pro desbloqueado — toda IA em nuvem e exportações em lote ativas.</string>
+
+    <string name="sheet_settings_title">Configurações do workspace e sincronização</string>
+    <string name="settings_appearance">Aparência</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_theme_dark">Escuro</string>
+    <string name="settings_dynamic_color">Cor dinâmica Material You</string>
+    <string name="settings_mermaid_theme">Tema Mermaid padrão (Pro)</string>
+    <string name="settings_cloud_sync">Sincronização em nuvem opcional</string>
+    <string name="settings_sign_in_google">Fazer login com o Google</string>
+    <string name="settings_sign_out">Sair</string>
+    <string name="settings_sync_now">Sincronizar workspace agora</string>
+    <string name="settings_cloud_unavailable">A sincronização em nuvem é ativada quando o Google Play Services e o Firebase estão configurados.</string>
+    <string name="settings_developer_preview">Prévia offline / Teste Pro</string>
+    <string name="settings_developer_preview_desc">Alterne entre os recursos Free e Pro para verificação offline.</string>
+    <string name="settings_privacy_policy">Política de privacidade</string>
+    <string name="cloud_web_client_missing">O ID do cliente do Google Sign-In não está configurado nesta versão.</string>
+
+    <string name="msg_copied_clipboard">Código %1$s copiado para a área de transferência</string>
+    <string name="msg_board_saved">\"%1$s\" salvo no arquivo local</string>
+    <string name="msg_import_too_large">A imagem excede o limite de segurança de 12 MB</string>
+    <string name="msg_ocr_complete">Foram extraídos %1$d nós e %2$d linhas de tabela</string>
+    <string name="msg_camera_permission_needed">A permissão de câmera é necessária para capturar uma foto do quadro</string>
+    <string name="msg_pro_required">Desbloqueie o Board2Code Pro para usar este recurso</string>
+</resources>

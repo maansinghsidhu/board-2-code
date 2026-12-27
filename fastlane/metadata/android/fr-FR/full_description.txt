@@ -1,0 +1,19 @@
+Transformez des photos de tableaux blancs en diagrammes Mermaid.js, tableaux Markdown et CSV propres en quelques secondes.
+
+Board2Code combine un redresseur de perspective à 4 points interactif avec suppression des reflets et un inspecteur de code à double volet conçu pour les ingénieurs et architectes.
+
+FONCTIONNALITÉS HORS-LIGNE (GRATUIT, SANS PUB, SANS COMPTE)
+• Redresseur de tableau à 4 points : ajustez les repères pour aplatir les angles et supprimer les reflets.
+• OCR local de tableaux et organigrammes : extrayez des tableaux en Markdown et CSV, ou regroupez les blocs en diagrammes Mermaid.
+• Inspecteur en double volet en direct : éditeur JetBrains Mono avec coloration syntaxique et validation en temps réel.
+• Exports locaux instantanés : copiez ou partagez des fichiers .mmd, .md et .csv directement via Android.
+• Superpouvoirs Android natifs : raccourcis d'application, tuile de paramètres rapides, cible de partage et widget Glance.
+
+BOARD2CODE PRO
+• Analyseur de topologie multimodal Gemini 2.5 Flash : convertit les schémas complexes en Mermaid.js & PlantUML validés.
+• Synchronisation cloud multi-appareil : connexion Google optionnelle pour synchroniser vos archives en toute sécurité.
+• Export ZIP par lot & PDF d'architecture : regroupez plusieurs tableaux dans une archive ZIP ou un rapport PDF vectoriel.
+• Thèmes Mermaid personnalisés : exportez des diagrammes avec des styles Blueprint, Dark Slate ou Emerald Grid.
+
+CONFIDENTIALITÉ AVANT TOUT
+La capture des tableaux et la génération de code fonctionnent à 100 % hors-ligne, sans publicités ni connexion obligatoire.

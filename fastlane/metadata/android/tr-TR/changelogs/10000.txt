@@ -1,0 +1,6 @@
+Board2Code'un ilk ticari sürümü:
+- İnteraktif 4 noktalı perspektif beyaz tahta düzeltici ve parlama giderme
+- Mermaid, Markdown ve CSV formatlarında cihaz içi akış şeması, ERD ve tablo ızgarası OCR
+- Syntax vurgulama ve canlı görsel düzenleyiciye sahip bölünmüş panelli pano
+- Pro Gemini 2.5 Flash topoloji ayrıştırıcı, PlantUML, toplu ZIP/PDF dışa aktarımı ve bulut senkronizasyonu
+- Glance Ana Ekran Widget'ı, Hızlı Ayarlar Kutucuğu ve Uygulama Kısayolları

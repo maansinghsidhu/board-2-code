@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Board2Code</string>
+    <string name="shortcut_scan_board_short">Escanear pizarra</string>
+    <string name="shortcut_scan_board_long">Capturar y convertir diagrama de pizarra</string>
+    <string name="shortcut_scan_table_short">Escanear tabla</string>
+    <string name="shortcut_scan_table_long">Capturar tabla a CSV y Markdown</string>
+    <string name="tile_scan_board">Escanear pizarra</string>
+    <string name="widget_name">Portapapeles Board2Code</string>
+    <string name="widget_subtitle">Último plano de pizarra</string>
+    <string name="widget_action_scan">Escanear pizarra</string>
+    <string name="widget_action_table">Escanear tabla</string>
+
+    <string name="mode_flowchart">Diagrama de flujo</string>
+    <string name="mode_table">Cuadrícula de tabla</string>
+    <string name="mode_erd">ERD</string>
+
+    <string name="format_mermaid">Mermaid</string>
+    <string name="format_markdown">Markdown</string>
+    <string name="format_csv">CSV</string>
+    <string name="format_plantuml">PlantUML</string>
+
+    <string name="tab_code_editor">Código</string>
+    <string name="tab_visual_editor">Nodos / Celdas</string>
+
+    <string name="action_capture">Capturar</string>
+    <string name="action_scan_ocr">Escanear pizarra</string>
+    <string name="action_ai_parse">Topología IA (Pro)</string>
+    <string name="action_copy">Copiar</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_save_board">Guardar</string>
+    <string name="action_export_zip">ZIP por lotes</string>
+    <string name="action_export_pdf">Informe PDF</string>
+    <string name="action_reset_quad">Restablecer cuadrángulo</string>
+    <string name="action_split_cycle">Cambiar tamaño</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_retry">Reintentar</string>
+    <string name="action_restore_purchases">Restaurar compras</string>
+    <string name="action_upgrade_pro">Mejorar a Pro</string>
+
+    <string name="cd_board_history">Historial de pizarras</string>
+    <string name="cd_settings">Configuración y sincronización</string>
+    <string name="cd_pro_status">Estado Pro</string>
+    <string name="cd_glare_toggle">Alternar eliminación de reflejos</string>
+    <string name="cd_preview_toggle">Alternar vista previa de enderezado</string>
+    <string name="cd_add_node">Añadir nodo</string>
+    <string name="cd_add_row">Añadir fila de tabla</string>
+    <string name="cd_remove_item">Eliminar elemento</string>
+
+    <string name="label_dewarped_view">Enderezado</string>
+    <string name="label_original_view">Edición de cuadrángulo</string>
+    <string name="label_glare_on">Antirreflejos activado</string>
+    <string name="label_glare_off">Tono original</string>
+    <string name="label_skew_metric">Inclinación %1$d%%</string>
+    <string name="label_valid_syntax">Válido %1$s · %2$d / %3$d</string>
+    <string name="label_syntax_error">Línea %1$d: %2$s</string>
+    <string name="label_pro_badge">PRO</string>
+    <string name="label_free_badge">GRATIS</string>
+    <string name="label_scanning">Analizando pizarra…</string>
+    <string name="label_empty_nodes">Aún no hay nodos analizados. Escanea una pizarra o toca + para añadir uno.</string>
+    <string name="label_empty_table">Aún no hay celdas. Toca + para añadir una fila.</string>
+    <string name="label_node_label">Etiqueta de nodo</string>
+    <string name="label_node_shape">Forma</string>
+    <string name="label_edge_label">Etiqueta de borde</string>
+    <string name="label_table_row">Fila %1$d</string>
+    <string name="label_board_title">Título de pizarra</string>
+
+    <string name="sheet_capture_title">Capturar o cargar pizarra</string>
+    <string name="sheet_capture_subtitle">Endereza la perspectiva de una foto o prueba con pizarrones integrados.</string>
+    <string name="capture_take_photo">Hacer foto de pizarra</string>
+    <string name="capture_pick_gallery">Importar foto de la galería</string>
+    <string name="capture_samples_header">Pizarras de muestra interactivas</string>
+    <string name="sample_auth_gateway">Flujo de pasarela API OAuth2</string>
+    <string name="sample_sprint_capacity">Tabla de capacidad Sprint 14</string>
+    <string name="sample_microservice_erd">ERD de microservicio de sincronización de inquilinos</string>
+
+    <string name="sheet_history_title">Archivo de pizarras guardadas</string>
+    <string name="history_search_hint">Buscar pizarras…</string>
+    <string name="history_empty">Ninguna pizarra guardada coincide con tu filtro.</string>
+    <string name="history_free_limit_note">El nivel gratuito mantiene historial local instantáneo; Pro desbloquea exportaciones ZIP y PDF por lotes y sincronización en la nube.</string>
+    <string name="history_delete_confirm_title">¿Eliminar pizarra guardada?</string>
+    <string name="history_delete_confirm_body">¿Eliminar \"%1$s\" del almacenamiento del espacio de trabajo local?</string>
+
+    <string name="sheet_paywall_title">Board2Code Pro</string>
+    <string name="sheet_paywall_subtitle">Análisis de topología multimodal con Gemini 2.5 Flash, sincronización multi-dispositivo y exportaciones de arquitectura en PDF/ZIP.</string>
+    <string name="paywall_feature_ai">Analizador de topología ERD y escritura desordenada con Gemini 2.5 Flash</string>
+    <string name="paywall_feature_sync">Sincronización de espacio de trabajo en Firebase entre múltiples dispositivos</string>
+    <string name="paywall_feature_export">Informes en PDF vectoriales y archivos ZIP de múltiples pizarras por lotes</string>
+    <string name="paywall_feature_themes">Temas Mermaid personalizados y emisor de código PlantUML</string>
+    <string name="paywall_best_value">MEJOR VALOR</string>
+    <string name="paywall_plan_monthly">Pro mensual</string>
+    <string name="paywall_plan_yearly">Pro anual</string>
+    <string name="paywall_plan_lifetime">Desbloqueo vitalicio</string>
+    <string name="paywall_pending_notice">La compra está pendiente de confirmación por parte de Google Play.</string>
+    <string name="paywall_active_notice">Pro desbloqueado: toda la IA en la nube y exportaciones por lotes activas.</string>
+
+    <string name="sheet_settings_title">Configuración del espacio de trabajo y sincronización</string>
+    <string name="settings_appearance">Apariencia</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_theme_dark">Oscuro</string>
+    <string name="settings_dynamic_color">Color dinámico Material You</string>
+    <string name="settings_mermaid_theme">Tema Mermaid predeterminado (Pro)</string>
+    <string name="settings_cloud_sync">Sincronización en la nube opcional</string>
+    <string name="settings_sign_in_google">Iniciar sesión con Google</string>
+    <string name="settings_sign_out">Cerrar sesión</string>
+    <string name="settings_sync_now">Sincronizar espacio de trabajo ahora</string>
+    <string name="settings_cloud_unavailable">La sincronización en la nube se activa cuando Google Play Services y Firebase están configurados.</string>
+    <string name="settings_developer_preview">Vista previa de prueba / Sin conexión Pro</string>
+    <string name="settings_developer_preview_desc">Cambia entre capacidades Free y Pro para verificación sin conexión.</string>
+    <string name="settings_privacy_policy">Política de privacidad</string>
+    <string name="cloud_web_client_missing">El ID de cliente de Google Sign-In no está configurado en esta compilación.</string>
+
+    <string name="msg_copied_clipboard">Código %1$s copiado al portapapeles</string>
+    <string name="msg_board_saved">\"%1$s\" guardado en el archivo local</string>
+    <string name="msg_import_too_large">La imagen supera el límite de seguridad de 12 MB</string>
+    <string name="msg_ocr_complete">Se extrajeron %1$d nodos y %2$d filas de tabla</string>
+    <string name="msg_camera_permission_needed">Se requiere permiso de cámara para capturar una foto de la pizarra</string>
+    <string name="msg_pro_required">Desbloquea Board2Code Pro para usar esta función</string>
+</resources>

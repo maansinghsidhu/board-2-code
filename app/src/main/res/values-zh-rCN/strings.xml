@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Board2Code</string>
+    <string name="shortcut_scan_board_short">扫描白板</string>
+    <string name="shortcut_scan_board_long">拍摄并转换白板图表</string>
+    <string name="shortcut_scan_table_short">扫描表格</string>
+    <string name="shortcut_scan_table_long">将表格转换为 CSV 与 Markdown</string>
+    <string name="tile_scan_board">扫描白板</string>
+    <string name="widget_name">Board2Code 剪贴板</string>
+    <string name="widget_subtitle">最新白板设计蓝图</string>
+    <string name="widget_action_scan">扫描白板</string>
+    <string name="widget_action_table">扫描表格</string>
+
+    <string name="mode_flowchart">流程图</string>
+    <string name="mode_table">表格网格</string>
+    <string name="mode_erd">实体关系图 (ERD)</string>
+
+    <string name="format_mermaid">Mermaid</string>
+    <string name="format_markdown">Markdown</string>
+    <string name="format_csv">CSV</string>
+    <string name="format_plantuml">PlantUML</string>
+
+    <string name="tab_code_editor">代码</string>
+    <string name="tab_visual_editor">节点 / 单元格</string>
+
+    <string name="action_capture">拍摄</string>
+    <string name="action_scan_ocr">扫描白板</string>
+    <string name="action_ai_parse">AI 拓扑解析 (Pro)</string>
+    <string name="action_copy">复制</string>
+    <string name="action_share">分享</string>
+    <string name="action_save_board">保存</string>
+    <string name="action_export_zip">批量 ZIP</string>
+    <string name="action_export_pdf">PDF 报告</string>
+    <string name="action_reset_quad">重置四角</string>
+    <string name="action_split_cycle">调整面板</string>
+    <string name="action_close">关闭</string>
+    <string name="action_delete">删除</string>
+    <string name="action_retry">重试</string>
+    <string name="action_restore_purchases">恢复购买</string>
+    <string name="action_upgrade_pro">升级 Pro 版</string>
+
+    <string name="cd_board_history">白板历史记录</string>
+    <string name="cd_settings">设置与同步</string>
+    <string name="cd_pro_status">Pro 状态</string>
+    <string name="cd_glare_toggle">切换反光去除</string>
+    <string name="cd_preview_toggle">切换透视矫正预览</string>
+    <string name="cd_add_node">添加节点</string>
+    <string name="cd_add_row">添加表格行</string>
+    <string name="cd_remove_item">移除项目</string>
+
+    <string name="label_dewarped_view">已矫正</string>
+    <string name="label_original_view">四角编辑</string>
+    <string name="label_glare_on">去反光: 开</string>
+    <string name="label_glare_off">原始色调</string>
+    <string name="label_skew_metric">倾斜度 %1$d%%</string>
+    <string name="label_valid_syntax">语法有效 %1$s · %2$d / %3$d</string>
+    <string name="label_syntax_error">第 %1$d 行: %2$s</string>
+    <string name="label_pro_badge">PRO</string>
+    <string name="label_free_badge">FREE</string>
+    <string name="label_scanning">正在分析白板…</string>
+    <string name="label_empty_nodes">尚未解析节点。请扫描白板或点击 + 添加节点。</string>
+    <string name="label_empty_table">尚无表格单元格。点击 + 添加一行。</string>
+    <string name="label_node_label">节点标签</string>
+    <string name="label_node_shape">形状</string>
+    <string name="label_edge_label">连线标签</string>
+    <string name="label_table_row">第 %1$d 行</string>
+    <string name="label_board_title">白板标题</string>
+
+    <string name="sheet_capture_title">拍摄或加载白板</string>
+    <string name="sheet_capture_subtitle">透视矫正照片，或使用内置的示例白板进行测试。</string>
+    <string name="capture_take_photo">拍摄白板照片</string>
+    <string name="capture_pick_gallery">从相册导入照片</string>
+    <string name="capture_samples_header">互动示例白板</string>
+    <string name="sample_auth_gateway">OAuth2 API 网关流程图</string>
+    <string name="sample_sprint_capacity">Sprint 14 容量表</string>
+    <string name="sample_microservice_erd">租户同步微服务 ERD</string>
+
+    <string name="sheet_history_title">已保存的白板归档</string>
+    <string name="history_search_hint">搜索白板…</string>
+    <string name="history_empty">没有符合筛选条件的白板。</string>
+    <string name="history_free_limit_note">免费版保留即时本地历史记录；Pro 版解锁批量 ZIP 与 PDF 导出以及云端同步功能。</string>
+    <string name="history_delete_confirm_title">删除保存的白板？</string>
+    <string name="history_delete_confirm_body">是否从本地工作区存储中移除“%1$s”？</string>
+
+    <string name="sheet_paywall_title">Board2Code Pro</string>
+    <string name="sheet_paywall_subtitle">多模态 Gemini 2.5 Flash 拓扑解析、多设备同步以及架构 PDF/ZIP 导出。</string>
+    <string name="paywall_feature_ai">Gemini 2.5 Flash 乱手写与 ERD 拓扑解析器</string>
+    <string name="paywall_feature_sync">多设备 Firebase 工作区同步</string>
+    <string name="paywall_feature_export">多白板批量 ZIP 与渲染矢量 PDF 报告</string>
+    <string name="paywall_feature_themes">自定义 Mermaid 主题与 PlantUML 代码生成器</string>
+    <string name="paywall_best_value">超值首选</string>
+    <string name="paywall_plan_monthly">Pro 月度订阅</string>
+    <string name="paywall_plan_yearly">Pro 年度订阅</string>
+    <string name="paywall_plan_lifetime">永久买断</string>
+    <string name="paywall_pending_notice">正在等待 Google Play 确认购买。</string>
+    <string name="paywall_active_notice">Pro 已解锁 — 所有云端 AI 与批量导出功能均已激活。</string>
+
+    <string name="sheet_settings_title">工作区设置与同步</string>
+    <string name="settings_appearance">外观</string>
+    <string name="settings_theme_system">跟随系统</string>
+    <string name="settings_theme_light">浅色</string>
+    <string name="settings_theme_dark">深色</string>
+    <string name="settings_dynamic_color">Material You 动态取色</string>
+    <string name="settings_mermaid_theme">默认 Mermaid 主题 (Pro)</string>
+    <string name="settings_cloud_sync">可选云端同步</string>
+    <string name="settings_sign_in_google">使用 Google 账号登录</string>
+    <string name="settings_sign_out">退出登录</string>
+    <string name="settings_sync_now">立即同步工作区</string>
+    <string name="settings_cloud_unavailable">配置 Google Play 服务与 Firebase 后将自动启用云端同步。</string>
+    <string name="settings_developer_preview">离线 / 测试 Pro 预览</string>
+    <string name="settings_developer_preview_desc">在 Free 与 Pro 功能之间切换以进行离线验证。</string>
+    <string name="settings_privacy_policy">隐私政策</string>
+    <string name="cloud_web_client_missing">此构建中未配置 Google 登录客户端 ID。</string>
+
+    <string name="msg_copied_clipboard">已将 %1$s 代码复制到剪贴板</string>
+    <string name="msg_board_saved">已将“%1$s”保存到本地归档</string>
+    <string name="msg_import_too_large">图片超过 12 MB 的安全限制</string>
+    <string name="msg_ocr_complete">已提取 %1$d 个节点和 %2$d 行表格</string>
+    <string name="msg_camera_permission_needed">拍摄白板照片需要相机权限</string>
+    <string name="msg_pro_required">解锁 Board2Code Pro 以使用此功能</string>
+</resources>

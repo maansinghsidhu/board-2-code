@@ -1,0 +1,19 @@
+Trasforma foto di lavagne disordinate in diagrammi Mermaid.js pronti per gli sviluppatori, tabelle Markdown compatibili con GitHub e CSV RFC-4180 puliti in pochi secondi.
+
+Board2Code combina un raddrizzatore di prospettiva a 4 punti interattivo con soppressione dei riflessi e un ispettore di codice a doppio riquadro costruito specificamente per ingegneri, architetti e team di prodotto.
+
+CARATTERISTICHE OFFLINE PRINCIPALI (GRATIS, ZERO ANNUNCI, NESSUN OBBLIGO DI REGISTRAZIONE)
+• Raddrizzatore lavagna a 4 punti: Trascina i mirini d'angolo di precisione per appiattire scatti inclinati e rimuovere i riflessi dall'alto.
+• OCR locale per tabelle e diagrammi: Estrae tabelle a griglia in Markdown e CSV sicuri, o raggruppa caselle e rombi in diagrammi di flusso Mermaid.
+• Ispettore a doppio riquadro in tempo reale: Editor JetBrains Mono con evidenziazione della sintassi, validazione in tempo reale e quick-editor per nodi e celle.
+• Esportazioni locali istantanee: Copia negli appunti o condividi file .mmd, .md e .csv direttamente tramite il foglio di condivisione Android.
+• Superpoteri Android nativi: Scorciatoie app (Scansiona lavagna / Scansiona tabella), riquadro Impostazioni rapide, condivisione immagini in entrata e widget Jetpack Glance.
+
+BOARD2CODE PRO
+• Parser topologico multimodale Gemini 2.5 Flash: Converte frecce manoscritte, corsie e diagrammi ERD in Mermaid.js e PlantUML convalidati.
+• Sincronizzazione cloud multi-dispositivo: Accesso Google opzionale per sincronizzare in modo sicuro il tuo archivio di diagrammi tra i dispositivi.
+• Esportazione ZIP batch e PDF di architettura: Raggruppa più lavagne in un archivio ZIP o genera un report di revisione PDF vettoriale formattato.
+• Temi Mermaid personalizzati: Esporta diagrammi con stile Blueprint, Dark Slate, Neutral Mono o Emerald Grid.
+
+LA PRIVACY AL PRIMO POSTO
+La cattura della lavagna, la correzione della prospettiva e la generazione del codice funzionano al 100% offline senza annunci e senza login obbligatorio.
