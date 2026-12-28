@@ -1,5 +1,6 @@
 package com.northfield.board2code.tile
 
+import android.annotation.SuppressLint
 import android.app.PendingIntent
 import android.content.Intent
 import android.os.Build
@@ -34,8 +35,14 @@ class BoardScanTileService : TileService() {
                 )
             startActivityAndCollapse(pending)
         } else {
-            @Suppress("DEPRECATION")
-            startActivityAndCollapse(intent)
+            launchLegacyTile(intent)
         }
+    }
+
+    // Only invoked on Android 8..13 (< API 34), where PendingIntent overload does not exist.
+    @Suppress("DEPRECATION")
+    @SuppressLint("StartActivityAndCollapseDeprecated")
+    private fun launchLegacyTile(intent: Intent) {
+        startActivityAndCollapse(intent)
     }
 }
