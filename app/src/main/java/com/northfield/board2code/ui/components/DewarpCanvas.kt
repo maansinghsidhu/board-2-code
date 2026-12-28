@@ -5,6 +5,7 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.gestures.detectDragGestures
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -15,6 +16,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.AutoAwesome
@@ -91,6 +93,7 @@ fun DewarpCanvasPane(
     var lastSnapStep by remember { mutableIntStateOf(-1) }
 
     val activeBmp = if (showDewarpedPreview) dewarpedBitmap ?: sourceBitmap else sourceBitmap
+    val activeImageBitmap = remember(activeBmp) { activeBmp?.asImageBitmap() }
     val primaryColor = MaterialTheme.colorScheme.primary
     val secondaryColor = MaterialTheme.colorScheme.secondary
     val outlineColor = MaterialTheme.colorScheme.outline
@@ -104,9 +107,12 @@ fun DewarpCanvasPane(
         verticalArrangement = Arrangement.spacedBy(8.dp),
     ) {
         Row(
-            modifier = Modifier.fillMaxWidth(),
+            modifier =
+                Modifier
+                    .fillMaxWidth()
+                    .horizontalScroll(rememberScrollState()),
             verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.SpaceBetween,
+            horizontalArrangement = Arrangement.spacedBy(6.dp),
         ) {
             Row(
                 horizontalArrangement = Arrangement.spacedBy(6.dp),
@@ -223,15 +229,12 @@ fun DewarpCanvasPane(
 
                 FilledTonalIconButton(
                     onClick = onResetQuad,
-                    modifier =
-                        Modifier
-                            .size(32.dp)
-                            .testTag("reset_quad_btn"),
+                    modifier = Modifier.testTag("reset_quad_btn"),
                 ) {
                     Icon(
                         imageVector = Icons.Outlined.Refresh,
                         contentDescription = stringResource(R.string.action_reset_quad),
-                        modifier = Modifier.size(16.dp),
+                        modifier = Modifier.size(18.dp),
                     )
                 }
             }
@@ -326,10 +329,9 @@ fun DewarpCanvasPane(
                     gy += step
                 }
 
-                if (activeBmp != null) {
-                    val imgBmp = activeBmp.asImageBitmap()
+                if (activeImageBitmap != null) {
                     drawImage(
-                        image = imgBmp,
+                        image = activeImageBitmap,
                         dstOffset = IntOffset.Zero,
                         dstSize = IntSize(size.width.roundToInt(), size.height.roundToInt()),
                     )
@@ -442,7 +444,10 @@ fun DewarpCanvasPane(
         }
 
         Row(
-            modifier = Modifier.fillMaxWidth(),
+            modifier =
+                Modifier
+                    .fillMaxWidth()
+                    .horizontalScroll(rememberScrollState()),
             horizontalArrangement = Arrangement.spacedBy(8.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
@@ -470,10 +475,7 @@ fun DewarpCanvasPane(
 
             Button(
                 onClick = onRunLocalScan,
-                modifier =
-                    Modifier
-                        .weight(1f)
-                        .testTag("scan_board_btn"),
+                modifier = Modifier.testTag("scan_board_btn"),
             ) {
                 Icon(
                     imageVector = Icons.Outlined.DocumentScanner,

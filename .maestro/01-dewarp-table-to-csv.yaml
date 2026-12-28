@@ -1,0 +1,33 @@
+appId: com.northfield.board2code
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "dewarp_canvas"
+- tapOn:
+    id: "capture_sheet_btn"
+- assertVisible:
+    id: "sample_sprint_capacity"
+- tapOn:
+    id: "sample_sprint_capacity"
+- assertVisible:
+    id: "mode_table"
+- assertVisible:
+    id: "format_csv"
+- tapOn:
+    id: "toggle_preview_btn"
+- tapOn:
+    id: "scan_board_btn"
+- tapOn:
+    id: "tab_visual"
+- assertVisible:
+    id: "btn_add_table_row"
+- tapOn:
+    id: "btn_add_table_row"
+- tapOn:
+    id: "tab_code"
+- assertVisible:
+    id: "syntax_status_pill"
+- tapOn:
+    id: "btn_copy_code"
+- takeScreenshot: "01-dewarp-table-to-csv"

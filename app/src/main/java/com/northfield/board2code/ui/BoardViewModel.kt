@@ -10,6 +10,7 @@ import android.graphics.Bitmap
 import android.net.Uri
 import androidx.core.content.FileProvider
 import androidx.lifecycle.AndroidViewModel
+import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.viewModelScope
 import com.northfield.board2code.Board2CodeApplication
 import com.northfield.board2code.R
@@ -34,6 +35,7 @@ import com.northfield.board2code.domain.SampleBoardPreset
 import com.northfield.board2code.domain.SampleBoardsCatalog
 import com.northfield.board2code.domain.SyntaxValidationResult
 import com.northfield.board2code.domain.TableGrid
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableSharedFlow
@@ -44,6 +46,7 @@ import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import java.io.File
 import java.io.FileOutputStream
 import java.util.UUID
@@ -95,8 +98,9 @@ data class BoardUiState(
     val statusBanner: String? = null,
 )
 
-class BoardViewModel @JvmOverloads constructor(
+class BoardViewModel(
     application: Application,
+    private val savedStateHandle: SavedStateHandle,
 ) : AndroidViewModel(application) {
     private val app = application as Board2CodeApplication
     private val dao = app.database.boardDao()
@@ -114,9 +118,13 @@ class BoardViewModel @JvmOverloads constructor(
     val events: SharedFlow<UiOneShotEvent> = _events.asSharedFlow()
 
     private var dewarpJob: Job? = null
-    private var pendingCameraFile: File? = null
+    private var hasIncomingIntentOverride: Boolean = false
 
     init {
+        val restoredSplit = savedStateHandle.get<Float>(KEY_SPLIT_FRACTION)
+        if (restoredSplit != null) {
+            _uiState.update { it.copy(splitFraction = restoredSplit) }
+        }
         observePersistenceAndEntitlements()
         seedInitialBoardsIfEmpty()
     }
@@ -164,7 +172,9 @@ class BoardViewModel @JvmOverloads constructor(
                     )
                 dao.upsertBoards(samples.map { BoardJsonMapper.toEntity(it) })
             }
-            val initialEntity = dao.getBoardById(prefs.activeBoardId) ?: dao.getAllBoardsOnce().firstOrNull()
+            if (hasIncomingIntentOverride) return@launch
+            val savedBoardId = savedStateHandle.get<String>(KEY_ACTIVE_BOARD_ID) ?: prefs.activeBoardId
+            val initialEntity = dao.getBoardById(savedBoardId) ?: dao.getAllBoardsOnce().firstOrNull()
             val initialDoc =
                 initialEntity?.let(BoardJsonMapper::toDomain)
                     ?: SampleBoardsCatalog.createPreset(SampleBoardPreset.AUTH_GATEWAY)
@@ -181,10 +191,12 @@ class BoardViewModel @JvmOverloads constructor(
         if (intent == null) return
         when (intent.action) {
             ACTION_SCAN_BOARD -> {
+                hasIncomingIntentOverride = true
                 loadSamplePreset(SampleBoardPreset.AUTH_GATEWAY)
                 openSheet(ActiveSheet.CAPTURE)
             }
             ACTION_SCAN_TABLE -> {
+                hasIncomingIntentOverride = true
                 loadSamplePreset(SampleBoardPreset.SPRINT_CAPACITY)
                 selectFormat(OutputFormat.CSV)
                 openSheet(ActiveSheet.CAPTURE)
@@ -198,6 +210,7 @@ class BoardViewModel @JvmOverloads constructor(
                         intent.getParcelableExtra(Intent.EXTRA_STREAM)
                     }
                 if (imageUri != null) {
+                    hasIncomingIntentOverride = true
                     importImageUri(imageUri)
                 }
             }
@@ -217,9 +230,10 @@ class BoardViewModel @JvmOverloads constructor(
             val next =
                 when {
                     state.splitFraction < 0.36f -> 0.44f
-                    state.splitFraction < 0.52f -> 0.58f
-                    else -> 0.32f
+                    state.splitFraction < 0.52f -> 0.54f
+                    else -> 0.36f
                 }
+            savedStateHandle[KEY_SPLIT_FRACTION] = next
             state.copy(splitFraction = next)
         }
     }
@@ -496,12 +510,13 @@ class BoardViewModel @JvmOverloads constructor(
     fun createCameraCaptureUri(): Uri {
         val dir = File(app.cacheDir, "captures").apply { mkdirs() }
         val file = File(dir, "capture_${System.currentTimeMillis()}.jpg")
-        pendingCameraFile = file
+        savedStateHandle[KEY_PENDING_CAMERA_PATH] = file.absolutePath
         return FileProvider.getUriForFile(app, "${app.packageName}.fileprovider", file)
     }
 
     fun onCameraPhotoCaptured(success: Boolean) {
-        val file = pendingCameraFile
+        val path = savedStateHandle.get<String>(KEY_PENDING_CAMERA_PATH)
+        val file = path?.let(::File)
         if (!success || file == null || !file.exists()) return
         closeSheet()
         viewModelScope.launch {
@@ -528,9 +543,15 @@ class BoardViewModel @JvmOverloads constructor(
                 _events.emit(UiOneShotEvent.ShowMessage(app.getString(R.string.msg_import_too_large)))
                 return@launch
             }
-            val capturesDir = File(app.cacheDir, "captures").apply { mkdirs() }
-            val file = File(capturesDir, "import_${System.currentTimeMillis()}.jpg")
-            FileOutputStream(file).use { out -> bmp.compress(Bitmap.CompressFormat.JPEG, 92, out) }
+            val file =
+                withContext(Dispatchers.IO) {
+                    val capturesDir = File(app.cacheDir, "captures").apply { mkdirs() }
+                    File(capturesDir, "import_${System.currentTimeMillis()}.jpg").also { outFile ->
+                        FileOutputStream(outFile).use { out ->
+                            bmp.compress(Bitmap.CompressFormat.JPEG, 92, out)
+                        }
+                    }
+                }
             val newDoc =
                 _uiState.value.activeBoard.copy(
                     id = "board_${UUID.randomUUID().toString().take(8)}",
@@ -808,6 +829,7 @@ class BoardViewModel @JvmOverloads constructor(
             }
         val code = CodeEmitterAndValidator.emit(board, safeFormat)
         val validation = CodeEmitterAndValidator.validateCode(safeFormat, code)
+        savedStateHandle[KEY_ACTIVE_BOARD_ID] = board.id
         _uiState.update {
             it.copy(
                 activeBoard = board,
@@ -829,5 +851,8 @@ class BoardViewModel @JvmOverloads constructor(
     companion object {
         const val ACTION_SCAN_BOARD = "com.northfield.board2code.ACTION_SCAN_BOARD"
         const val ACTION_SCAN_TABLE = "com.northfield.board2code.ACTION_SCAN_TABLE"
+        private const val KEY_PENDING_CAMERA_PATH = "pending_camera_path"
+        private const val KEY_ACTIVE_BOARD_ID = "active_board_id"
+        private const val KEY_SPLIT_FRACTION = "split_fraction"
     }
 }
