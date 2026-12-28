@@ -1,0 +1,32 @@
+appId: com.northfield.board2code
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "btn_pro_badge"
+- tapOn:
+    id: "btn_pro_badge"
+- assertVisible:
+    id: "plan_board2code_pro_yearly"
+- assertVisible:
+    id: "btn_restore_purchases"
+- takeScreenshot: "03a-pro-paywall"
+- pressKey: back
+- tapOn:
+    id: "btn_open_settings"
+- assertVisible:
+    id: "switch_pro_preview"
+- tapOn:
+    id: "switch_pro_preview"
+- pressKey: back
+- tapOn:
+    id: "ai_topology_btn"
+- tapOn:
+    id: "format_markdown"
+- assertVisible:
+    id: "syntax_status_pill"
+- tapOn:
+    id: "format_plantuml"
+- assertVisible:
+    id: "syntax_status_pill"
+- takeScreenshot: "03-pro-batch-markdown-export"

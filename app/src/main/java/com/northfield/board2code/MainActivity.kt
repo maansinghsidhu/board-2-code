@@ -16,6 +16,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.semantics.semantics
@@ -28,6 +29,7 @@ import com.northfield.board2code.ui.BoardViewModel
 import com.northfield.board2code.ui.BoardWorkspaceScreen
 import com.northfield.board2code.ui.UiOneShotEvent
 import com.northfield.board2code.ui.theme.Board2CodeTheme
+import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
     private val viewModel: BoardViewModel by viewModels()
@@ -50,6 +52,7 @@ class MainActivity : ComponentActivity() {
     private fun Board2CodeAppRoot() {
         val state by viewModel.uiState.collectAsStateWithLifecycle()
         val snackbarHostState = remember { SnackbarHostState() }
+        val uiScope = rememberCoroutineScope()
 
         LifecycleEventEffect(Lifecycle.Event.ON_RESUME) {
             viewModel.onAppResume()
@@ -62,14 +65,26 @@ class MainActivity : ComponentActivity() {
                 viewModel.onCameraPhotoCaptured(captured)
             }
 
+        val launchCameraSafe: () -> Unit = {
+            runCatching {
+                cameraLauncher.launch(viewModel.createCameraCaptureUri())
+            }.onFailure {
+                uiScope.launch {
+                    snackbarHostState.showSnackbar(getString(R.string.msg_camera_permission_needed))
+                }
+            }
+        }
+
         val permissionLauncher =
             rememberLauncherForActivityResult(
                 contract = ActivityResultContracts.RequestPermission(),
             ) { granted ->
                 if (granted) {
-                    cameraLauncher.launch(viewModel.createCameraCaptureUri())
+                    launchCameraSafe()
                 } else {
-                    snackbarHostState.currentSnackbarData?.dismiss()
+                    uiScope.launch {
+                        snackbarHostState.showSnackbar(getString(R.string.msg_camera_permission_needed))
+                    }
                 }
             }
 
@@ -134,12 +149,14 @@ class MainActivity : ComponentActivity() {
                             Manifest.permission.CAMERA,
                         ) == PackageManager.PERMISSION_GRANTED
                     if (granted) {
-                        cameraLauncher.launch(viewModel.createCameraCaptureUri())
+                        launchCameraSafe()
                     } else {
                         permissionLauncher.launch(Manifest.permission.CAMERA)
                     }
                 },
-                onPickGallery = { galleryLauncher.launch("image/*") },
+                onPickGallery = {
+                    runCatching { galleryLauncher.launch("image/*") }
+                },
                 onLoadSample = viewModel::loadSamplePreset,
                 onHistoryQueryChange = viewModel::updateHistoryQuery,
                 onSelectSavedBoard = viewModel::loadSavedBoard,

@@ -1,0 +1,36 @@
+appId: com.northfield.board2code
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "dewarp_canvas"
+- tapOn:
+    id: "capture_sheet_btn"
+- tapOn:
+    id: "sample_auth_gateway"
+- tapOn:
+    id: "mode_flowchart"
+- tapOn:
+    id: "format_mermaid"
+- tapOn:
+    id: "toggle_glare_btn"
+- tapOn:
+    id: "reset_quad_btn"
+- tapOn:
+    id: "tab_visual"
+- assertVisible:
+    id: "btn_add_node"
+- tapOn:
+    id: "btn_add_node"
+- tapOn:
+    id: "tab_code"
+- assertVisible:
+    id: "syntax_status_pill"
+- tapOn:
+    id: "btn_save_board"
+- tapOn:
+    id: "btn_open_history"
+- assertVisible:
+    id: "history_search_input"
+- pressKey: back
+- takeScreenshot: "02-flowchart-mermaid-edit"

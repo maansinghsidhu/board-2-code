@@ -3,12 +3,15 @@
 package com.northfield.board2code.ui.components
 
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -83,6 +86,8 @@ fun CaptureAndSamplesSheet(
             modifier =
                 Modifier
                     .fillMaxWidth()
+                    .verticalScroll(rememberScrollState())
+                    .imePadding()
                     .semantics { testTagsAsResourceId = true }
                     .padding(horizontal = 20.dp, vertical = 12.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
@@ -212,6 +217,8 @@ fun BoardsHistorySheet(
             modifier =
                 Modifier
                     .fillMaxWidth()
+                    .verticalScroll(rememberScrollState())
+                    .imePadding()
                     .semantics { testTagsAsResourceId = true }
                     .padding(horizontal = 20.dp, vertical = 12.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp),
@@ -249,7 +256,7 @@ fun BoardsHistorySheet(
                 )
             } else {
                 LazyColumn(
-                    modifier = Modifier.height(280.dp),
+                    modifier = Modifier.heightIn(min = 120.dp, max = 260.dp),
                     verticalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
                     items(filtered, key = { it.id }) { item ->
@@ -329,7 +336,10 @@ fun BoardsHistorySheet(
             dismissButton = {
                 TextButton(
                     onClick = { pendingDelete = null },
-                    modifier = Modifier.semantics { testTagsAsResourceId = true },
+                    modifier =
+                        Modifier
+                            .semantics { testTagsAsResourceId = true }
+                            .testTag("cancel_delete_board"),
                 ) {
                     Text(stringResource(R.string.action_close))
                 }
@@ -479,7 +489,12 @@ fun PaywallSheet(
                         Text(
                             text = "${offering.formattedPrice}${offering.product.periodLabel}",
                             style = TabularMetricStyle,
-                            color = MaterialTheme.colorScheme.primary,
+                            color =
+                                if (isBest) {
+                                    MaterialTheme.colorScheme.onPrimaryContainer
+                                } else {
+                                    MaterialTheme.colorScheme.primary
+                                },
                         )
                     }
                 }
@@ -539,7 +554,13 @@ fun SettingsSyncSheet(
                 color = MaterialTheme.colorScheme.primary,
             )
 
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Row(
+                modifier =
+                    Modifier
+                        .fillMaxWidth()
+                        .horizontalScroll(rememberScrollState()),
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
                 ThemePreference.entries.forEach { pref ->
                     val labelRes =
                         when (pref) {
@@ -575,12 +596,19 @@ fun SettingsSyncSheet(
                 color = MaterialTheme.colorScheme.primary,
             )
 
-            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            Row(
+                modifier =
+                    Modifier
+                        .fillMaxWidth()
+                        .horizontalScroll(rememberScrollState()),
+                horizontalArrangement = Arrangement.spacedBy(6.dp),
+            ) {
                 MermaidTheme.entries.forEach { mTheme ->
                     FilterChip(
                         selected = preferences.defaultMermaidTheme == mTheme,
                         onClick = { onSelectMermaidTheme(mTheme) },
                         label = { Text(mTheme.label, maxLines = 1) },
+                        modifier = Modifier.testTag("mermaid_theme_${mTheme.name.lowercase()}"),
                     )
                 }
             }
@@ -618,13 +646,19 @@ fun SettingsSyncSheet(
                     Button(
                         onClick = onSyncNow,
                         enabled = !cloudAuth.isSyncing,
-                        modifier = Modifier.weight(1f),
+                        modifier =
+                            Modifier
+                                .weight(1f)
+                                .testTag("btn_sync_now"),
                     ) {
                         Icon(Icons.Outlined.CloudSync, contentDescription = null, modifier = Modifier.size(16.dp))
                         Spacer(Modifier.width(6.dp))
                         Text(stringResource(R.string.settings_sync_now))
                     }
-                    OutlinedButton(onClick = onSignOutGoogle) {
+                    OutlinedButton(
+                        onClick = onSignOutGoogle,
+                        modifier = Modifier.testTag("btn_sign_out"),
+                    ) {
                         Text(stringResource(R.string.settings_sign_out))
                     }
                 }

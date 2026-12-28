@@ -54,6 +54,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.OffsetMapping
 import androidx.compose.ui.text.input.TransformedText
 import androidx.compose.ui.text.input.VisualTransformation
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.northfield.board2code.R
 import com.northfield.board2code.domain.BoardDocument
@@ -126,24 +127,25 @@ fun CodeInspectorPane(
         }
 
         Row(
-            modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.SpaceBetween,
+            modifier =
+                Modifier
+                    .fillMaxWidth()
+                    .horizontalScroll(rememberScrollState()),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                FilterChip(
-                    selected = inspectorTab == InspectorTab.CODE,
-                    onClick = { onSelectTab(InspectorTab.CODE) },
-                    label = { Text(stringResource(R.string.tab_code_editor)) },
-                    modifier = Modifier.testTag("tab_code"),
-                )
-                FilterChip(
-                    selected = inspectorTab == InspectorTab.VISUAL,
-                    onClick = { onSelectTab(InspectorTab.VISUAL) },
-                    label = { Text(stringResource(R.string.tab_visual_editor)) },
-                    modifier = Modifier.testTag("tab_visual"),
-                )
-            }
+            FilterChip(
+                selected = inspectorTab == InspectorTab.CODE,
+                onClick = { onSelectTab(InspectorTab.CODE) },
+                label = { Text(stringResource(R.string.tab_code_editor), maxLines = 1) },
+                modifier = Modifier.testTag("tab_code"),
+            )
+            FilterChip(
+                selected = inspectorTab == InspectorTab.VISUAL,
+                onClick = { onSelectTab(InspectorTab.VISUAL) },
+                label = { Text(stringResource(R.string.tab_visual_editor), maxLines = 1) },
+                modifier = Modifier.testTag("tab_visual"),
+            )
 
             ValidationStatusPill(
                 format = selectedFormat,
@@ -286,6 +288,7 @@ private fun ValidationStatusPill(
                 style = TabularMetricStyle,
                 color = content,
                 maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
             )
         }
     }
@@ -331,7 +334,7 @@ private fun SyntaxCodeEditorBox(
                     Text(
                         text = i.toString(),
                         style = CodeEditorStyle,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.65f),
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                 }
             }
@@ -345,6 +348,7 @@ private fun SyntaxCodeEditorBox(
                 modifier =
                     Modifier
                         .weight(1f)
+                        .horizontalScroll(rememberScrollState())
                         .testTag("code_editor_field"),
             )
         }
@@ -430,12 +434,12 @@ private fun VisualStructureEditor(
                                 )
                                 IconButton(
                                     onClick = { onRemoveTableRow(rIdx) },
-                                    modifier = Modifier.size(32.dp),
+                                    modifier = Modifier.testTag("btn_delete_row_$rIdx"),
                                 ) {
                                     Icon(
                                         Icons.Outlined.DeleteOutline,
                                         contentDescription = stringResource(R.string.cd_remove_item),
-                                        modifier = Modifier.size(18.dp),
+                                        modifier = Modifier.size(20.dp),
                                     )
                                 }
                             }
@@ -550,15 +554,16 @@ private fun NodeEditorCard(
                 onUpdateNode(node.id, node.label, next)
             },
             label = { Text(node.shape.name.take(4)) },
+            modifier = Modifier.testTag("node_shape_${node.id}"),
         )
         IconButton(
             onClick = { onRemoveNode(node.id) },
-            modifier = Modifier.size(32.dp),
+            modifier = Modifier.testTag("btn_delete_node_${node.id}"),
         ) {
             Icon(
                 Icons.Outlined.DeleteOutline,
                 contentDescription = stringResource(R.string.cd_remove_item),
-                modifier = Modifier.size(18.dp),
+                modifier = Modifier.size(20.dp),
             )
         }
     }
