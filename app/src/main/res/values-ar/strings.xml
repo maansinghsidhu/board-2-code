@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Board2Code</string>
+    <string name="shortcut_scan_board_short">مسح اللوحة</string>
+    <string name="shortcut_scan_board_long">التقاط وتحويل مخطط السبورة البيضاء</string>
+    <string name="shortcut_scan_table_short">مسح الجدول</string>
+    <string name="shortcut_scan_table_long">التقاط الجدول إلى CSV و Markdown</string>
+    <string name="tile_scan_board">مسح اللوحة</string>
+    <string name="widget_name">الحافظة Board2Code</string>
+    <string name="widget_subtitle">أحدث مخطط للسبورة البيضاء</string>
+    <string name="widget_action_scan">مسح اللوحة</string>
+    <string name="widget_action_table">مسح الجدول</string>
+
+    <string name="mode_flowchart">مخطط انسيابي</string>
+    <string name="mode_table">شبكة الجدول</string>
+    <string name="mode_erd">مخطط الكيانات (ERD)</string>
+
+    <string name="format_mermaid">Mermaid</string>
+    <string name="format_markdown">Markdown</string>
+    <string name="format_csv">CSV</string>
+    <string name="format_plantuml">PlantUML</string>
+
+    <string name="tab_code_editor">الكود</string>
+    <string name="tab_visual_editor">العقد / الخلايا</string>
+
+    <string name="action_capture">التقاط</string>
+    <string name="action_scan_ocr">مسح اللوحة</string>
+    <string name="action_ai_parse">تحليل الذكاء الاصطناعي (Pro)</string>
+    <string name="action_copy">نسخ</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_save_board">حفظ</string>
+    <string name="action_export_zip">ضغط ZIP</string>
+    <string name="action_export_pdf">تقرير PDF</string>
+    <string name="action_reset_quad">إعادة ضبط الرباعي</string>
+    <string name="action_split_cycle">تغيير حجم اللوحة</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_restore_purchases">استعادة المشتريات</string>
+    <string name="action_upgrade_pro">ترقية إلى Pro</string>
+
+    <string name="cd_board_history">سجل اللوحات</string>
+    <string name="cd_settings">الإعدادات والمزامنة</string>
+    <string name="cd_pro_status">حالة Pro</string>
+    <string name="cd_glare_toggle">تبديل إزالة الوهج</string>
+    <string name="cd_preview_toggle">تبديل معاينة التصحيح</string>
+    <string name="cd_add_node">إضافة عقدة</string>
+    <string name="cd_add_row">إضافة صف جدول</string>
+    <string name="cd_remove_item">إزالة العنصر</string>
+
+    <string name="label_dewarped_view">مصحح المنظور</string>
+    <string name="label_original_view">تعديل الرباعي</string>
+    <string name="label_glare_on">إزالة الوهج مفعلة</string>
+    <string name="label_glare_off">الوضع الأصلي</string>
+    <string name="label_skew_metric">الانحراف %1$d%%</string>
+    <string name="label_valid_syntax">صالح %1$s · %2$d / %3$d</string>
+    <string name="label_syntax_error">السطر %1$d: %2$s</string>
+    <string name="label_pro_badge">PRO</string>
+    <string name="label_free_badge">FREE</string>
+    <string name="label_scanning">جاري تحليل السبورة البيضاء…</string>
+    <string name="label_empty_nodes">لم يتم تحليل أي عقد بعد. امحُ لوحة أو انقر فوق + لإضافة عقدة.</string>
+    <string name="label_empty_table">لا توجد خلايا جدول بعد. انقر فوق + لإضافة صف.</string>
+    <string name="label_node_label">تسمية العقدة</string>
+    <string name="label_node_shape">الشكل</string>
+    <string name="label_edge_label">تسمية الحافة</string>
+    <string name="label_table_row">الصف %1$d</string>
+    <string name="label_board_title">عنوان اللوحة</string>
+
+    <string name="sheet_capture_title">التقاط أو تحميل السبورة البيضاء</string>
+    <string name="sheet_capture_subtitle">تصحيح منظور الصورة أو الاختبار باستخدام لوحات المخططات المدمجة.</string>
+    <string name="capture_take_photo">التقاط صورة السبورة البيضاء</string>
+    <string name="capture_pick_gallery">استيراد صورة من المعرض</string>
+    <string name="capture_samples_header">لوحات تجريبية تفاعلية</string>
+    <string name="sample_auth_gateway">مخطط انسيابي لبوابة مصادقة OAuth2</string>
+    <string name="sample_sprint_capacity">جدول سعة السप्रिंट 14</string>
+    <string name="sample_microservice_erd">مخطط كيانات خدمة الميكرو المتزامنة (ERD)</string>
+
+    <string name="sheet_history_title">أرشيف اللوحات المحفوظة</string>
+    <string name="history_search_hint">بحث في اللوحات…</string>
+    <string name="history_empty">لا توجد لوحات محفوظة تطابق بحثك.</string>
+    <string name="history_free_limit_note">النسخة المجانية توفر سجلاً محلياً فورياً؛ وتفتح نسخة Pro تصدير ملفات ZIP و PDF المجمعة والمزامنة السحابية.</string>
+    <string name="history_delete_confirm_title">حذف اللوحة المحفوظة؟</string>
+    <string name="history_delete_confirm_body">إزالة \"%1$s\" من وحدة التخزين المحلية؟</string>
+
+    <string name="sheet_paywall_title">Board2Code Pro</string>
+    <string name="sheet_paywall_subtitle">محلل طوبولوجيا Gemini 2.5 Flash المتعدد الوسائط، ومزامنة الأجهزة المتعددة، وتصدير تقارير PDF/ZIP المعمارية.</string>
+    <string name="paywall_feature_ai">محلل الخط اليدوي وطوبولوجيا ERD عبر Gemini 2.5 Flash</string>
+    <string name="paywall_feature_sync">مزامنة مساحة العمل عبر أجهزة متعددة باستخدام Firebase</string>
+    <string name="paywall_feature_export">تصدير أرشيف ZIP متعدد اللوحات وتقارير PDF متجهة منسقة</string>
+    <string name="paywall_feature_themes">سمات Mermaid مخصصة ومصدر كود PlantUML</string>
+    <string name="paywall_best_value">أفضل قيمة</string>
+    <string name="paywall_plan_monthly">اشتراك Pro الشهري</string>
+    <string name="paywall_plan_yearly">اشتراك Pro السنوي</string>
+    <string name="paywall_plan_lifetime">فتح مدى الحياة</string>
+    <string name="paywall_pending_notice">عملية الشراء في انتظار تأكيد Google Play.</string>
+    <string name="paywall_active_notice">تم تفعيل Pro — جميع ميزات الذكاء الاصطناعي والتصدير المجمع نشطة.</string>
+
+    <string name="sheet_settings_title">إعدادات مساحة العمل والمزامنة</string>
+    <string name="settings_appearance">المظهر</string>
+    <string name="settings_theme_system">النظام</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_dark">داكن</string>
+    <string name="settings_dynamic_color">لون Material You الديناميكي</string>
+    <string name="settings_mermaid_theme">سمة Mermaid الافتراضية (Pro)</string>
+    <string name="settings_cloud_sync">المزامنة السحابية الاختيارية</string>
+    <string name="settings_sign_in_google">تسجيل الدخول باستخدام Google</string>
+    <string name="settings_sign_out">تسجيل الخروج</string>
+    <string name="settings_sync_now">مزامنة مساحة العمل الآن</string>
+    <string name="settings_cloud_unavailable">تتعطل المزامنة السحابية حتى يتم تكوين خدمات Google Play و Firebase.</string>
+    <string name="settings_developer_preview">معاينة Pro التجريبية / دون اتصال</string>
+    <string name="settings_developer_preview_desc">التبديل بين ميزات الإصدار المجاني و Pro للتحقق بدون إنترنت.</string>
+    <string name="settings_privacy_policy">سياسة الخصوصية</string>
+    <string name="cloud_web_client_missing">معرف عميل تسجيل دخول Google غير مُكوّن في هذا الإصدار.</string>
+
+    <string name="msg_copied_clipboard">تم نسخ كود %1$s إلى الحافظة</string>
+    <string name="msg_board_saved">تم حفظ \"%1$s\" في الأرشيف المحلي</string>
+    <string name="msg_import_too_large">الصورة تتجاوز حد الأمان البالغ 12 ميجابايت</string>
+    <string name="msg_ocr_complete">تم استخراج %1$d عقدة و %2$d صف جدول</string>
+    <string name="msg_camera_permission_needed">إذن الكاميرا مطلوب لالتقاط صورة السبورة البيضاء</string>
+    <string name="msg_pro_required">قم بترقية Board2Code Pro لاستخدام هذه الميزة</string>
+</resources>

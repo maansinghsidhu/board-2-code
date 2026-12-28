@@ -1,0 +1,1 @@
+Scan whiteboard flowcharts & tables into Mermaid, Markdown, and clean CSV.

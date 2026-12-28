@@ -1,0 +1,6 @@
+Erste kommerzielle Version von Board2Code:
+- Interaktiver 4-Punkt-Perspektiven-Entzerrer & Blendungsfilter
+- On-Device-Flussdiagramm-, ERD- & Tabellen-OCR in Mermaid, Markdown & CSV
+- Geteilter Code-Inspektor mit Syntaxhervorgabe & visuellem Editor
+- Pro Gemini 2.5 Flash Topologie-Parser, PlantUML, ZIP/PDF-Export & Cloud-Sync
+- Glance-Widget, Schnellzugriffskachel & App-Verknüpfungen

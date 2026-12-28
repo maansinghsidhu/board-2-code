@@ -1,0 +1,1 @@
+Versión inicial de Board2Code con enderezador de perspectiva de 4 puntos, OCR local y exportaciones Pro de Gemini Flash.

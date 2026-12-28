@@ -1,0 +1,1 @@
+Converti diagrammi e tabelle da lavagna in Mermaid, Markdown e CSV pulito.

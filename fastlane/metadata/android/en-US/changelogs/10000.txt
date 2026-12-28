@@ -1,0 +1,6 @@
+Initial commercial release of Board2Code:
+- Interactive 4-point perspective whiteboard dewarper & glare removal
+- On-device flowchart, ERD, and table grid OCR into Mermaid, Markdown, and RFC-4180 CSV
+- Split-Pane Field Clipboard with syntax highlighting & live visual editor
+- Pro Gemini 2.5 Flash topology parser, PlantUML, batch ZIP/PDF export & cloud sync
+- Glance Home Widget, Quick Settings Tile & App Shortcuts

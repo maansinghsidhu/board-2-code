@@ -1,0 +1,19 @@
+Convierte fotos de pizarras desordenadas en diagramas Mermaid.js listos para desarrolladores, tablas en Markdown y CSV limpio conforme a RFC-4180 en segundos.
+
+Board2Code combina un rectificador de perspectiva homográfica de 4 puntos interactivo con supresión de reflejos y un inspector de código de doble panel diseñado específicamente para ingenieros, arquitectos y equipos de producto.
+
+CARACTERÍSTICAS PRINCIPALES OFFLINE (GRATIS, SIN ANUNCIOS, SIN REGISTRO OBLIGATORIO)
+• Enderezador de pizarra de 4 puntos: arrastra retículas de esquinas de precisión para aplanar tomas anguladas y eliminar reflejos.
+• OCR local de tablas y diagramas de flujo: extrae tablas en cuadrícula a Markdown y CSV seguro, o agrupa cuadros y rombos de decisión en diagramas Mermaid.
+• Inspector de doble panel en vivo: editor JetBrains Mono con resaltado de sintaxis, validación en tiempo real y editor rápido de nodos/celdas.
+• Exportaciones locales instantáneas: copia al portapapeles o comparte archivos .mmd, .md y .csv directamente mediante el menú de compartir de Android.
+• Superpoderes nativos de Android: atajos de aplicación (Escanear pizarra / Tabla), mosaico de ajustes rápidos, destino de compartir de imágenes y widget Glance de pantalla de inicio.
+
+BOARD2CODE PRO
+• Analizador de topología multimodal Gemini 2.5 Flash: convierte flechas dibujadas a mano, carriles y ERD en Mermaid.js y PlantUML validados.
+• Sincronización en la nube multi-dispositivo: inicio de sesión opcional con Google para sincronizar tu archivo de diagramas de forma segura entre dispositivos.
+• Exportación por lotes ZIP y PDF de arquitectura: empaqueta múltiples pizarras en un archivo ZIP o genera informes PDF vectoriales formateados.
+• Temas Mermaid personalizados: exporta diagramas con estilos Blueprint, Dark Slate, Neutral Mono o Emerald Grid.
+
+PRIVACIDAD PRIMERO
+La captura de pizarras, la corrección de perspectiva y la generación de código funcionan 100% offline, sin anuncios ni inicio de sesión obligatorio.

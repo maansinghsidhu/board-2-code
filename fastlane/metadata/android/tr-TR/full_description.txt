@@ -1,0 +1,19 @@
+Karmaşık beyaz tahta fotoğraflarını saniyeler içinde geliştirici dostu Mermaid.js diyagramlarına, GitHub uyumlu Markdown tablolarına ve temiz RFC-4180 CSV dosyalarına dönüştürün.
+
+Board2Code, mühendisler, mimarlar ve ürün ekipleri için özel olarak tasarlanmış parlama önleme özellikli interaktif 4 noktalı perspektif düzeltici ve bölünmüş bölmeli kod denetçisini birleştirir.
+
+TEMEL ÇEVRİMDIŞI ÖZELLİKLER (ÜCRETSİZ, REKLAMSIZ, ZORUNLU GİRİŞ YOK)
+• 4 Noktalı Beyaz Tahta Düzeltici: Açısal çekimleri düzeltmek ve tavan parlamalarını gidermek için hassas köşe hedeflerini sürükleyin.
+• Cihaz İçi Tablo & Akış Şeması OCR: Izgara tablolarını Markdown ve formül güvenli CSV'ye çıkarır ya da kutu ve elmaları Mermaid akış şemalarına kümelendirir.
+• Canlı Bölünmüş Bölme Denetçisi: Gerçek zamanlı doğrulama ve satır içi Düğüm/Hücre hızlı düzenleyicisine sahip JetBrains Mono düzenleyici.
+• Anlık Yerel Dışa Aktarımlar: Panoya kopyalayın veya .mmd, .md ve .csv dosyalarını doğrudan Android Paylaşım Sayfası ile paylaşın.
+• Yerel Android Süper Güçleri: Uygulama Kısayolları (Tahtayı Tara / Tabloyu Tara), Hızlı Ayarlar Kutucuğu, gelen görsel paylaşım hedefi ve Jetpack Glance Ana Ekran Widget'ı.
+
+BOARD2CODE PRO
+• Gemini 2.5 Flash Çok Modlu Topoloji Ayrıştırıcı: Karmakarışık el yazısı okları, kulvarları ve ERD'leri onaylanmış Mermaid.js & PlantUML'ye dönüştürür.
+• Çoklu Cihaz Bulut Çalışma Alanı Senkronizasyonu: Diyagram arşivinizi cihazlar arasında güvenle eşitleyen isteğe bağlı Google ile Oturum Açma.
+• Toplu ZIP & Mimari PDF Dışa Aktarımı: Birden fazla tahtayı bir ZIP arşivinde paketleyin veya biçimlendirilmiş bir vektör PDF inceleme raporu oluşturun.
+• Özel Mermaid Temaları: Taslak (Blueprint), Koyu Gri (Dark Slate), Nötr Mono (Neutral Mono) veya Zümrüt Izgara (Emerald Grid) stilleriyle diyagramlar dışa aktarın.
+
+GİZLİLİK ÖNCELİKLİ
+Temel beyaz tahta yakalama, perspektif düzeltme ve kod oluşturma; reklam ve zorunlu oturum açma olmaksızın %100 çevrimdışı çalışır.

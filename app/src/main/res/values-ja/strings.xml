@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Board2Code</string>
+    <string name="shortcut_scan_board_short">ボードスキャン</string>
+    <string name="shortcut_scan_board_long">ホワイトボードの図面を撮影して変換</string>
+    <string name="shortcut_scan_table_short">テーブルスキャン</string>
+    <string name="shortcut_scan_table_long">表をCSVとMarkdownにキャプチャ</string>
+    <string name="tile_scan_board">ボードスキャン</string>
+    <string name="widget_name">Board2Code クリップボード</string>
+    <string name="widget_subtitle">最新のホワイトボード設計図</string>
+    <string name="widget_action_scan">ボードスキャン</string>
+    <string name="widget_action_table">テーブルスキャン</string>
+
+    <string name="mode_flowchart">フローチャート</string>
+    <string name="mode_table">テーブルグリッド</string>
+    <string name="mode_erd">ER図</string>
+
+    <string name="format_mermaid">Mermaid</string>
+    <string name="format_markdown">Markdown</string>
+    <string name="format_csv">CSV</string>
+    <string name="format_plantuml">PlantUML</string>
+
+    <string name="tab_code_editor">コード</string>
+    <string name="tab_visual_editor">ノード / セル</string>
+
+    <string name="action_capture">撮影</string>
+    <string name="action_scan_ocr">ボードスキャン</string>
+    <string name="action_ai_parse">AI トポロジ (Pro)</string>
+    <string name="action_copy">コピー</string>
+    <string name="action_share">共有</string>
+    <string name="action_save_board">保存</string>
+    <string name="action_export_zip">一括ZIP</string>
+    <string name="action_export_pdf">PDFレポート</string>
+    <string name="action_reset_quad">四隅をリセット</string>
+    <string name="action_split_cycle">ペイン幅調整</string>
+    <string name="action_close">閉じる</string>
+    <string name="action_delete">削除</string>
+    <string name="action_retry">再試行</string>
+    <string name="action_restore_purchases">購入を復元</string>
+    <string name="action_upgrade_pro">Proにアップグレード</string>
+
+    <string name="cd_board_history">ボード履歴</string>
+    <string name="cd_settings">設定と同期</string>
+    <string name="cd_pro_status">Proステータス</string>
+    <string name="cd_glare_toggle">映り込み除去の切り替え</string>
+    <string name="cd_preview_toggle">歪み補正プレビューの切り替え</string>
+    <string name="cd_add_node">ノードを追加</string>
+    <string name="cd_add_row">行を追加</string>
+    <string name="cd_remove_item">アイテムを削除</string>
+
+    <string name="label_dewarped_view">歪み補正済み</string>
+    <string name="label_original_view">四隅編集</string>
+    <string name="label_glare_on">映り込み除去: オン</string>
+    <string name="label_glare_off">生画像</string>
+    <string name="label_skew_metric">歪み %1$d%%</string>
+    <string name="label_valid_syntax">有効な構文 %1$s · %2$d / %3$d</string>
+    <string name="label_syntax_error">%1$d行目: %2$s</string>
+    <string name="label_pro_badge">PRO</string>
+    <string name="label_free_badge">FREE</string>
+    <string name="label_scanning">ホワイトボードを解析中…</string>
+    <string name="label_empty_nodes">ノードがまだ解析されていません。ボードをスキャンするか「+」をタップして追加してください。</string>
+    <string name="label_empty_table">テーブルセルがまだありません。「+」をタップして行を追加してください。</string>
+    <string name="label_node_label">ノードラベル</string>
+    <string name="label_node_shape">形状</string>
+    <string name="label_edge_label">エッジラベル</string>
+    <string name="label_table_row">行 %1$d</string>
+    <string name="label_board_title">ボードタイトル</string>
+
+    <string name="sheet_capture_title">ホワイトボードの撮影または読み込み</string>
+    <string name="sheet_capture_subtitle">写真の遠近法を補正するか、内蔵のサンプルボードでお試しください。</string>
+    <string name="capture_take_photo">ホワイトボードを撮影</string>
+    <string name="capture_pick_gallery">ギャラリーから画像を選択</string>
+    <string name="capture_samples_header">インタラクティブサンプルボード</string>
+    <string name="sample_auth_gateway">OAuth2 APIゲートウェイ フローチャート</string>
+    <string name="sample_sprint_capacity">スプリント14 キャパシティテーブル</string>
+    <string name="sample_microservice_erd">テナント同期マイクロサービス ER図</string>
+
+    <string name="sheet_history_title">保存済みボードアーカイブ</string>
+    <string name="history_search_hint">ボードを検索…</string>
+    <string name="history_empty">条件に一致する保存済みボードはありません。</string>
+    <string name="history_free_limit_note">Free版ではローカル履歴を即座に保持。Proでは一括ZIP・PDFエクスポートおよびクラウド同期が解放されます。</string>
+    <string name="history_delete_confirm_title">保存済みボードを削除しますか？</string>
+    <string name="history_delete_confirm_body">ローカルストレージから「%1$s」を削除しますか？</string>
+
+    <string name="sheet_paywall_title">Board2Code Pro</string>
+    <string name="sheet_paywall_subtitle">マルチモーダルGemini 2.5 Flashによるトポロジ解析、マルチデバイス同期、およびアーキテクチャPDF/ZIPエクスポート。</string>
+    <string name="paywall_feature_ai">Gemini 2.5 Flash手書き文字＆ER図トポロジパーサー</string>
+    <string name="paywall_feature_sync">マルチデバイス対応のFirebaseワークスペース同期</string>
+    <string name="paywall_feature_export">複数ボードの一括ZIPおよびレンダリング済みベクターPDFレポート</string>
+    <string name="paywall_feature_themes">カスタムMermaidテーマとPlantUMLコードエミッター</string>
+    <string name="paywall_best_value">ベストバリュー</string>
+    <string name="paywall_plan_monthly">月額Pro</string>
+    <string name="paywall_plan_yearly">年間Pro</string>
+    <string name="paywall_plan_lifetime">買い切りPro</string>
+    <string name="paywall_pending_notice">Google Playからの購入確認を待っています。</string>
+    <string name="paywall_active_notice">Proが有効化されました — すべてのクラウドAIおよび一括エクスポートが利用可能です。</string>
+
+    <string name="sheet_settings_title">ワークスペース設定と同期</string>
+    <string name="settings_appearance">外観</string>
+    <string name="settings_theme_system">システム</string>
+    <string name="settings_theme_light">ライト</string>
+    <string name="settings_theme_dark">ダーク</string>
+    <string name="settings_dynamic_color">Material You ダイナミックカラー</string>
+    <string name="settings_mermaid_theme">デフォルトのMermaidテーマ (Pro)</string>
+    <string name="settings_cloud_sync">オプショナル クラウド同期</string>
+    <string name="settings_sign_in_google">Googleでサインイン</string>
+    <string name="settings_sign_out">サインアウト</string>
+    <string name="settings_sync_now">今すぐワークスペースを同期</string>
+    <string name="settings_cloud_unavailable">Google Play開発者サービスとFirebaseが設定されている場合にクラウド同期が有効になります。</string>
+    <string name="settings_developer_preview">オフライン / テスト用Proプレビュー</string>
+    <string name="settings_developer_preview_desc">オフライン検証用にFreeとProの機能を切り替えます。</string>
+    <string name="settings_privacy_policy">プライバシーポリシー</string>
+    <string name="cloud_web_client_missing">このビルドではGoogleサインインのクライアントIDが設定されていません。</string>
+
+    <string name="msg_copied_clipboard">%1$sコードをクリップボードにコピーしました</string>
+    <string name="msg_board_saved">「%1$s」をローカルアーカイブに保存しました</string>
+    <string name="msg_import_too_large">画像サイズが12MBの安全制限を超えています</string>
+    <string name="msg_ocr_complete">%1$d個のノードと%2$d行のテーブルを抽出しました</string>
+    <string name="msg_camera_permission_needed">ホワイトボードを撮影するにはカメラ権限が必要です</string>
+    <string name="msg_pro_required">この機能を使用するにはBoard2Code Proをアンロックしてください</string>
+</resources>

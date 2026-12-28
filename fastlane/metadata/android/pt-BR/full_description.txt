@@ -1,0 +1,19 @@
+Converta fotos de quadros bagunçados em diagramas Mermaid.js prontos para desenvolvedores, tabelas em Markdown e CSV limpo em segundos.
+
+O Board2Code combina um dewarper de perspectiva homográfica de 4 pontos interativo com supressão de reflexos e um inspetor de código em painel duplo construído especificamente para engenheiros, arquitetos e equipes de produto.
+
+PRINCIPAIS RECURSOS OFFLINE (GRÁTIS, SEM ANÚNCIOS, SEM CADASTRO OBRIGATÓRIO)
+• Dewarper de quadro de 4 pontos: arraste retículas de canto de precisão para achatar fotos anguladas e remover reflexos.
+• OCR local de tabelas e fluxogramas: extrai tabelas em grade para Markdown e CSV seguro, ou agrupa caixas e losangos em fluxogramas Mermaid.
+• Inspetor de painel duplo ao vivo: editor JetBrains Mono com destaque de sintaxe, validação em tempo real e editor rápido de nós/células.
+• Exportações locais instantâneas: copie para a área de transferência ou compartilhe arquivos .mmd, .md e .csv diretamente via Android Share Sheet.
+• Superpoderes nativos do Android: atalhos de aplicativo (Escanear quadro / Tabela), bloco de configurações rápidas, destino de compartilhamento e widget Glance na tela inicial.
+
+BOARD2CODE PRO
+• Analisador de topologia multimodal Gemini 2.5 Flash: converte setas desenhadas à mão, raias e ERDs em Mermaid.js e PlantUML validados.
+• Sincronização de workspace em nuvem multi-dispositivo: login opcional com Google sincronizando seu arquivo de diagramas com segurança entre dispositivos.
+• Exportação em lote ZIP e PDF de arquitetura: empacote múltiplos quadros em um arquivo ZIP ou gere relatórios PDF vetoriais formatados.
+• Temas Mermaid personalizados: exporte diagramas com estilos Blueprint, Dark Slate, Neutral Mono ou Emerald Grid.
+
+PRIVACIDADE EM PRIMEIRO LUGAR
+A captura principal de quadros, a correção de perspectiva e a geração de código funcionam 100% offline, sem anúncios e sem login obrigatório.

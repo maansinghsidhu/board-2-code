@@ -1,0 +1,1 @@
+Versão inicial do Board2Code com dewarper de perspectiva de 4 pontos, OCR local e exportações Pro do Gemini Flash.

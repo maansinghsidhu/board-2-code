@@ -1,0 +1,1 @@
+Beyaz tahta akış şemalarını Mermaid, Markdown ve CSV\'ye dönüştürün.
